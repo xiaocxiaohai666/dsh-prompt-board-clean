@@ -1,6 +1,6 @@
 {
   "name": "dsh-prompt-board-clean",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "description": "Prompt board — pick prompt terms inside the DSH page and run local ComfyUI workflows without leaving the app; clean / SFW edition, no NSFW content",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
