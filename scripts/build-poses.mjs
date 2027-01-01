@@ -35,6 +35,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs, printHelp, printEffective } from './_args.mjs';
+import { localString } from "../lib/local-paths.js";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const PLUGIN_ROOT = path.join(HERE, '..');
@@ -45,7 +46,7 @@ const SPEC = [
     flag: 'pose-root',
     env: 'PROMPT_BOARD_POSE_ROOT',
     kind: 'path',
-    default: '<姿势库根>',
+    default: localString('poseRootFallback'),
     label: '姿势库根',
     desc: '需含 data/pose-zh.json、img/、thumbs/',
   },
