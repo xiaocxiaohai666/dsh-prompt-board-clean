@@ -1,0 +1,74 @@
+{
+  "name": "dsh-prompt-board-clean",
+  "version": "0.6.7",
+  "description": "Prompt board — pick prompt terms inside the DSH page and run local ComfyUI workflows without leaving the app; clean / SFW edition, no NSFW content",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "YG",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaocxiaohai666/dsh-prompt-board-clean.git"
+  },
+  "homepage": "https://github.com/xiaocxiaohai666/dsh-prompt-board-clean#readme",
+  "bugs": {
+    "url": "https://github.com/xiaocxiaohai666/dsh-prompt-board-clean/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "comfyui",
+    "stable-diffusion",
+    "prompt",
+    "workflow",
+    "clean",
+    "sfw",
+    "no-nsfw"
+  ],
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib",
+    "scripts",
+    "docs",
+    "locale",
+    "data/library.json",
+    "data/library.example.json",
+    "data/workflows.example.json",
+    "data/canvas-catalog.json",
+    "data/canvas-descriptions.json",
+    "data/zh-map.json",
+    "data/zh-map-extra.json",
+    "data/vocab-local.json",
+    "data/README.md",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "engines": {
+      "dsh": ">=0.2.1-rc.1 <0.3.0 || 0.3.0-rc.2"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

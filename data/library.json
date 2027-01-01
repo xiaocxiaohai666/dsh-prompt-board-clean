@@ -1,0 +1,5832 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-11T09:44:00.790Z",
+ "library": {
+  "id": "prompt-board",
+  "title_zh": "提示词画板词库",
+  "purpose": "mixed",
+  "sensitive": false,
+  "source": "本地人物词库 + 本地姿势库分类 + 本地词表 + builtin 中性身材比例与负面画质词"
+ },
+ "stats": {
+  "groups": 31,
+  "entries": 655,
+  "with_zh": 655,
+  "zh_missing": 0,
+  "skipped": 0,
+  "removed_duplicates": 0,
+  "pose_note": "姿势分类未随包发布，需本地生成",
+  "local_note": "2 组 / 98 词"
+ },
+ "groups": [
+  {
+   "id": "age",
+   "name": "年龄",
+   "nameEn": "age",
+   "order": 1,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "nose_shape",
+   "name": "鼻型",
+   "nameEn": "nose shape",
+   "order": 2,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "expression",
+   "name": "表情",
+   "nameEn": "expression",
+   "order": 2,
+   "join": ", ",
+   "multi": true,
+   "polarity": "positive"
+  },
+  {
+   "id": "mouth_shape",
+   "name": "唇型",
+   "nameEn": "mouth shape",
+   "order": 2,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "complexion",
+   "name": "肤色",
+   "nameEn": "complexion",
+   "order": 2,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "skin_texture",
+   "name": "肤质",
+   "nameEn": "skin texture",
+   "order": 2,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "nationality",
+   "name": "国籍",
+   "nameEn": "nationality",
+   "order": 2,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "face_shape",
+   "name": "脸型",
+   "nameEn": "face shape",
+   "order": 2,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "eyebrows",
+   "name": "眉形",
+   "nameEn": "eyebrows",
+   "order": 2,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "face_feature",
+   "name": "面部特征",
+   "nameEn": "face feature",
+   "order": 2,
+   "join": ", ",
+   "multi": true,
+   "polarity": "positive"
+  },
+  {
+   "id": "eyes",
+   "name": "眼睛",
+   "nameEn": "eyes",
+   "order": 2,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "eye_shape",
+   "name": "眼型",
+   "nameEn": "eye shape",
+   "order": 2,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "hair_color",
+   "name": "发色",
+   "nameEn": "hair color",
+   "order": 3,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "hair_style",
+   "name": "发型",
+   "nameEn": "hair style",
+   "order": 3,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "hair_length",
+   "name": "发长",
+   "nameEn": "hair length",
+   "order": 3,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "facial_hair",
+   "name": "胡须",
+   "nameEn": "facial hair",
+   "order": 3,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "shoulders",
+   "name": "肩线",
+   "nameEn": "shoulders",
+   "order": 4,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "body_type",
+   "name": "体型",
+   "nameEn": "body type",
+   "order": 4,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "clothing",
+   "name": "服装",
+   "nameEn": "clothing",
+   "order": 5,
+   "join": ", ",
+   "multi": true,
+   "polarity": "positive"
+  },
+  {
+   "id": "accessories",
+   "name": "配饰",
+   "nameEn": "accessories",
+   "order": 5,
+   "join": ", ",
+   "multi": true,
+   "polarity": "positive"
+  },
+  {
+   "id": "body_proportion",
+   "name": "身材比例",
+   "nameEn": "body proportion",
+   "order": 5,
+   "join": ", ",
+   "multi": true,
+   "polarity": "positive"
+  },
+  {
+   "id": "footwear",
+   "name": "鞋",
+   "nameEn": "footwear",
+   "order": 5,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "makeup",
+   "name": "妆容",
+   "nameEn": "makeup",
+   "order": 5,
+   "join": ", ",
+   "multi": false,
+   "polarity": "positive"
+  },
+  {
+   "id": "negative_quality",
+   "name": "负面·画质",
+   "order": 8,
+   "join": ", ",
+   "multi": true,
+   "polarity": "negative"
+  },
+  {
+   "id": "negative_anatomy",
+   "name": "负面·结构",
+   "order": 8,
+   "join": ", ",
+   "multi": true,
+   "polarity": "negative"
+  },
+  {
+   "id": "quality_resolution",
+   "name": "画质·分辨率",
+   "order": 8,
+   "join": ", ",
+   "multi": true,
+   "polarity": "positive"
+  },
+  {
+   "id": "quality_medium",
+   "name": "画质·介质与后期",
+   "order": 8,
+   "join": ", ",
+   "multi": true,
+   "polarity": "positive"
+  },
+  {
+   "id": "quality_camera",
+   "name": "画质·镜头光学",
+   "order": 8,
+   "join": ", ",
+   "multi": true,
+   "polarity": "positive"
+  },
+  {
+   "id": "quality_sharpness",
+   "name": "画质·微细节",
+   "order": 8,
+   "join": ", ",
+   "multi": true,
+   "polarity": "positive"
+  },
+  {
+   "id": "local_neg_hand",
+   "name": "负向·手部（本地）",
+   "nameEn": "",
+   "order": 20,
+   "join": ", ",
+   "multi": true,
+   "polarity": "negative"
+  },
+  {
+   "id": "local_neg_other",
+   "name": "负向·其他崩点（本地）",
+   "nameEn": "",
+   "order": 22,
+   "join": ", ",
+   "multi": true,
+   "polarity": "negative"
+  }
+ ],
+ "terms": [
+  {
+   "id": "female.body_type.slim",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "slim build",
+   "zh": "纤细体型",
+   "source": "female/body_type.json#0"
+  },
+  {
+   "id": "female.body_type.lean",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "lean build",
+   "zh": "精瘦体型",
+   "source": "female/body_type.json#1"
+  },
+  {
+   "id": "female.body_type.wiry",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "wiry build",
+   "zh": "结实瘦削体型",
+   "source": "female/body_type.json#2"
+  },
+  {
+   "id": "female.body_type.petite",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "petite build",
+   "zh": "娇小体型",
+   "source": "female/body_type.json#3"
+  },
+  {
+   "id": "female.body_type.average",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "average build",
+   "zh": "中等体型",
+   "source": "female/body_type.json#4"
+  },
+  {
+   "id": "female.body_type.athletic",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "athletic build",
+   "zh": "运动员体型",
+   "source": "female/body_type.json#5"
+  },
+  {
+   "id": "female.body_type.muscular",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "muscular build",
+   "zh": "肌肉型体格",
+   "source": "female/body_type.json#6"
+  },
+  {
+   "id": "female.body_type.tall_lean",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "tall and lean build",
+   "zh": "高挑精瘦体型",
+   "source": "female/body_type.json#7"
+  },
+  {
+   "id": "female.body_type.tall_athletic",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "tall and athletic build",
+   "zh": "高挑运动型体格",
+   "source": "female/body_type.json#8"
+  },
+  {
+   "id": "female.body_type.lanky",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "lanky build",
+   "zh": "瘦长体型",
+   "source": "female/body_type.json#9"
+  },
+  {
+   "id": "female.body_type.pear",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "pear-shaped build",
+   "zh": "梨形体型",
+   "source": "female/body_type.json#10"
+  },
+  {
+   "id": "female.body_type.hourglass",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "hourglass build",
+   "zh": "沙漏型体型",
+   "source": "female/body_type.json#11"
+  },
+  {
+   "id": "female.body_type.curvy",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "curvy build",
+   "zh": "曲线丰满体型",
+   "source": "female/body_type.json#12"
+  },
+  {
+   "id": "female.body_type.full_figured",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "full-figured build",
+   "zh": "丰腴体型",
+   "source": "female/body_type.json#13"
+  },
+  {
+   "id": "female.body_type.softly_built",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "soft build",
+   "zh": "柔软体型",
+   "source": "female/body_type.json#14"
+  },
+  {
+   "id": "female.body_type.heavyset",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "heavyset build",
+   "zh": "厚实体型",
+   "source": "female/body_type.json#15"
+  },
+  {
+   "id": "female.body_type.stocky",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "stocky build",
+   "zh": "矮壮体型",
+   "source": "female/body_type.json#16"
+  },
+  {
+   "id": "female.body_type.broad_build",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "broad build",
+   "zh": "宽肩体型",
+   "source": "female/body_type.json#17"
+  },
+  {
+   "id": "female.body_type.soft_midsection",
+   "group": "body_type",
+   "subgroup": "female",
+   "en": "soft-bellied build",
+   "zh": "小腹柔软体型",
+   "source": "female/body_type.json#18"
+  },
+  {
+   "id": "female.clothing.plain_t_shirt",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a plain t-shirt",
+   "zh": "素色T恤",
+   "source": "female/clothing.json#0"
+  },
+  {
+   "id": "female.clothing.fitted_t_shirt",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a fitted t-shirt",
+   "zh": "修身T恤",
+   "source": "female/clothing.json#1"
+  },
+  {
+   "id": "female.clothing.button_up_shirt",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a button-up shirt",
+   "zh": "系扣衬衫",
+   "source": "female/clothing.json#2"
+  },
+  {
+   "id": "female.clothing.blouse",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a blouse",
+   "zh": "女式衬衫（blouse）",
+   "source": "female/clothing.json#3"
+  },
+  {
+   "id": "female.clothing.tank_top",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a tank top",
+   "zh": "背心",
+   "source": "female/clothing.json#4"
+  },
+  {
+   "id": "female.clothing.camisole",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a camisole",
+   "zh": "吊带小背心",
+   "source": "female/clothing.json#5"
+  },
+  {
+   "id": "female.clothing.off_shoulder_top",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "an off-shoulder top",
+   "zh": "一字肩上衣",
+   "source": "female/clothing.json#6"
+  },
+  {
+   "id": "female.clothing.peplum_top",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a peplum top",
+   "zh": "荷叶摆上衣",
+   "source": "female/clothing.json#7"
+  },
+  {
+   "id": "female.clothing.knit_sweater",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a knit sweater",
+   "zh": "针织毛衣",
+   "source": "female/clothing.json#8"
+  },
+  {
+   "id": "female.clothing.cardigan",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a cardigan",
+   "zh": "开衫",
+   "source": "female/clothing.json#9"
+  },
+  {
+   "id": "female.clothing.hoodie",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a hoodie",
+   "zh": "连帽卫衣",
+   "source": "female/clothing.json#10"
+  },
+  {
+   "id": "female.clothing.turtleneck",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a turtleneck",
+   "zh": "高领毛衣",
+   "source": "female/clothing.json#11"
+  },
+  {
+   "id": "female.clothing.denim_jacket",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a denim jacket",
+   "zh": "牛仔夹克",
+   "source": "female/clothing.json#12"
+  },
+  {
+   "id": "female.clothing.leather_jacket",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a leather jacket",
+   "zh": "皮夹克",
+   "source": "female/clothing.json#13"
+  },
+  {
+   "id": "female.clothing.puffer_jacket",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a puffer jacket",
+   "zh": "羽绒服",
+   "source": "female/clothing.json#14"
+  },
+  {
+   "id": "female.clothing.trench_coat",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a trench coat",
+   "zh": "风衣",
+   "source": "female/clothing.json#15"
+  },
+  {
+   "id": "female.clothing.wool_coat",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a wool coat",
+   "zh": "羊毛大衣",
+   "source": "female/clothing.json#16"
+  },
+  {
+   "id": "female.clothing.blazer",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a blazer",
+   "zh": "西装外套",
+   "source": "female/clothing.json#17"
+  },
+  {
+   "id": "female.clothing.tailored_suit",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a tailored suit",
+   "zh": "定制西装",
+   "source": "female/clothing.json#18"
+  },
+  {
+   "id": "female.clothing.jumpsuit",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a jumpsuit",
+   "zh": "连体裤",
+   "source": "female/clothing.json#19"
+  },
+  {
+   "id": "female.clothing.sundress",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a sundress",
+   "zh": "吊带连衣裙",
+   "source": "female/clothing.json#20"
+  },
+  {
+   "id": "female.clothing.wrap_dress",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a wrap dress",
+   "zh": "包裹式连衣裙",
+   "source": "female/clothing.json#21"
+  },
+  {
+   "id": "female.clothing.maxi_dress",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a maxi dress",
+   "zh": "长及脚踝的连衣裙",
+   "source": "female/clothing.json#22"
+  },
+  {
+   "id": "female.clothing.cocktail_dress",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a cocktail dress",
+   "zh": "鸡尾酒裙",
+   "source": "female/clothing.json#23"
+  },
+  {
+   "id": "female.clothing.gym_wear",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "gym wear",
+   "zh": "健身服",
+   "source": "female/clothing.json#24"
+  },
+  {
+   "id": "female.clothing.sportswear",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "sportswear",
+   "zh": "运动服",
+   "source": "female/clothing.json#25"
+  },
+  {
+   "id": "female.clothing.streetwear",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "streetwear",
+   "zh": "街头穿搭",
+   "source": "female/clothing.json#26"
+  },
+  {
+   "id": "female.clothing.casual_wear",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "casual wear",
+   "zh": "休闲装",
+   "source": "female/clothing.json#27"
+  },
+  {
+   "id": "female.clothing.smart_casual",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "smart-casual attire",
+   "zh": "雅致休闲装",
+   "source": "female/clothing.json#28"
+  },
+  {
+   "id": "female.clothing.business_wear",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "business attire",
+   "zh": "商务正装",
+   "source": "female/clothing.json#29"
+  },
+  {
+   "id": "female.clothing.business_casual",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "business-casual attire",
+   "zh": "商务休闲装",
+   "source": "female/clothing.json#30"
+  },
+  {
+   "id": "female.clothing.formal_wear",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "formal attire",
+   "zh": "正装礼服",
+   "source": "female/clothing.json#31"
+  },
+  {
+   "id": "female.clothing.loungewear",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "loungewear",
+   "zh": "居家服",
+   "source": "female/clothing.json#32"
+  },
+  {
+   "id": "female.clothing.beachwear",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "beachwear",
+   "zh": "海滩装",
+   "source": "female/clothing.json#33"
+  },
+  {
+   "id": "female.clothing.linen_shirt",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a loose linen shirt",
+   "zh": "宽松亚麻衬衫",
+   "source": "female/clothing.json#34"
+  },
+  {
+   "id": "female.clothing.overalls",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "denim overalls",
+   "zh": "牛仔背带裤",
+   "source": "female/clothing.json#35"
+  },
+  {
+   "id": "female.clothing.raincoat",
+   "group": "clothing",
+   "subgroup": "female",
+   "en": "a hooded raincoat",
+   "zh": "连帽雨衣",
+   "source": "female/clothing.json#36"
+  },
+  {
+   "id": "female.face_feature.high_cheekbones",
+   "group": "face_feature",
+   "subgroup": "female",
+   "en": "high cheekbones",
+   "zh": "高颧骨",
+   "source": "female/face_feature.json#0"
+  },
+  {
+   "id": "female.face_feature.scar_through_eyebrow",
+   "group": "face_feature",
+   "subgroup": "female",
+   "en": "a faint scar through one eyebrow",
+   "zh": "一侧眉毛上一道淡疤",
+   "source": "female/face_feature.json#1"
+  },
+  {
+   "id": "female.face_feature.cleft_chin",
+   "group": "face_feature",
+   "subgroup": "female",
+   "en": "a softly cleft chin",
+   "zh": "柔和的美人沟下巴",
+   "source": "female/face_feature.json#2"
+  },
+  {
+   "id": "female.face_feature.dimples",
+   "group": "face_feature",
+   "subgroup": "female",
+   "en": "dimples",
+   "zh": "酒窝",
+   "source": "female/face_feature.json#3"
+  },
+  {
+   "id": "female.face_feature.gap_toothed_smile",
+   "group": "face_feature",
+   "subgroup": "female",
+   "en": "a gap-toothed smile",
+   "zh": "门牙有缝的笑",
+   "source": "female/face_feature.json#4"
+  },
+  {
+   "id": "female.face_feature.beauty_mark",
+   "group": "face_feature",
+   "subgroup": "female",
+   "en": "a beauty mark above the lip",
+   "zh": "唇上美人痣",
+   "source": "female/face_feature.json#5"
+  },
+  {
+   "id": "female.face_feature.birthmark",
+   "group": "face_feature",
+   "subgroup": "female",
+   "en": "a small birthmark",
+   "zh": "小胎记",
+   "source": "female/face_feature.json#6"
+  },
+  {
+   "id": "female.face_shape.oval",
+   "group": "face_shape",
+   "subgroup": "female",
+   "en": "oval",
+   "zh": "鹅蛋脸",
+   "source": "female/face_shape.json#0"
+  },
+  {
+   "id": "female.face_shape.round",
+   "group": "face_shape",
+   "subgroup": "female",
+   "en": "round",
+   "zh": "圆",
+   "source": "female/face_shape.json#1"
+  },
+  {
+   "id": "female.face_shape.square",
+   "group": "face_shape",
+   "subgroup": "female",
+   "en": "square",
+   "zh": "方脸",
+   "source": "female/face_shape.json#2"
+  },
+  {
+   "id": "female.face_shape.heart",
+   "group": "face_shape",
+   "subgroup": "female",
+   "en": "heart",
+   "zh": "心形脸",
+   "source": "female/face_shape.json#3"
+  },
+  {
+   "id": "female.face_shape.diamond",
+   "group": "face_shape",
+   "subgroup": "female",
+   "en": "diamond",
+   "zh": "菱形脸",
+   "source": "female/face_shape.json#4"
+  },
+  {
+   "id": "female.face_shape.oblong",
+   "group": "face_shape",
+   "subgroup": "female",
+   "en": "oblong",
+   "zh": "长脸",
+   "source": "female/face_shape.json#5"
+  },
+  {
+   "id": "female.face_shape.triangular",
+   "group": "face_shape",
+   "subgroup": "female",
+   "en": "triangular",
+   "zh": "三角脸",
+   "source": "female/face_shape.json#6"
+  },
+  {
+   "id": "female.face_shape.angular",
+   "group": "face_shape",
+   "subgroup": "female",
+   "en": "angular",
+   "zh": "棱角脸",
+   "source": "female/face_shape.json#7"
+  },
+  {
+   "id": "female.facial_hair.clean_shaven",
+   "group": "facial_hair",
+   "subgroup": "female",
+   "en": "clean shaven",
+   "zh": "干净无胡",
+   "source": "female/facial_hair.json#0"
+  },
+  {
+   "id": "female.facial_hair.light_facial_hair",
+   "group": "facial_hair",
+   "subgroup": "female",
+   "en": "fine facial hair above the upper lip",
+   "zh": "上唇细软胡须",
+   "source": "female/facial_hair.json#1"
+  },
+  {
+   "id": "female.facial_hair.chin_hair",
+   "group": "facial_hair",
+   "subgroup": "female",
+   "en": "a few visible chin hairs",
+   "zh": "下巴上几根可见的胡须",
+   "source": "female/facial_hair.json#2"
+  },
+  {
+   "id": "female.footwear.bare_feet",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "bare feet",
+   "zh": "赤脚",
+   "source": "female/footwear.json#0"
+  },
+  {
+   "id": "female.footwear.flip_flops",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "flip-flops",
+   "zh": "人字拖",
+   "source": "female/footwear.json#1"
+  },
+  {
+   "id": "female.footwear.sandals",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "sandals",
+   "zh": "凉鞋",
+   "source": "female/footwear.json#2"
+  },
+  {
+   "id": "female.footwear.slides",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "slides",
+   "zh": "一字拖",
+   "source": "female/footwear.json#3"
+  },
+  {
+   "id": "female.footwear.crocs",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "crocs",
+   "zh": "洞洞鞋（Crocs）",
+   "source": "female/footwear.json#4"
+  },
+  {
+   "id": "female.footwear.sneakers",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "sneakers",
+   "zh": "运动鞋",
+   "source": "female/footwear.json#5"
+  },
+  {
+   "id": "female.footwear.running_shoes",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "running shoes",
+   "zh": "跑鞋",
+   "source": "female/footwear.json#6"
+  },
+  {
+   "id": "female.footwear.basketball_shoes",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "basketball shoes",
+   "zh": "篮球鞋",
+   "source": "female/footwear.json#7"
+  },
+  {
+   "id": "female.footwear.canvas_shoes",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "canvas shoes",
+   "zh": "帆布鞋",
+   "source": "female/footwear.json#8"
+  },
+  {
+   "id": "female.footwear.high_top_sneakers",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "high-top sneakers",
+   "zh": "高帮运动鞋",
+   "source": "female/footwear.json#9"
+  },
+  {
+   "id": "female.footwear.skate_shoes",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "skate shoes",
+   "zh": "滑板鞋",
+   "source": "female/footwear.json#10"
+  },
+  {
+   "id": "female.footwear.loafers",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "loafers",
+   "zh": "乐福鞋",
+   "source": "female/footwear.json#11"
+  },
+  {
+   "id": "female.footwear.boat_shoes",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "boat shoes",
+   "zh": "帆船鞋",
+   "source": "female/footwear.json#12"
+  },
+  {
+   "id": "female.footwear.espadrilles",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "espadrilles",
+   "zh": "草编鞋",
+   "source": "female/footwear.json#13"
+  },
+  {
+   "id": "female.footwear.moccasins",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "moccasins",
+   "zh": "莫卡辛鞋",
+   "source": "female/footwear.json#14"
+  },
+  {
+   "id": "female.footwear.slippers",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "slippers",
+   "zh": "家居拖鞋",
+   "source": "female/footwear.json#15"
+  },
+  {
+   "id": "female.footwear.dress_shoes",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "dress shoes",
+   "zh": "正装皮鞋",
+   "source": "female/footwear.json#16"
+  },
+  {
+   "id": "female.footwear.oxford_shoes",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "oxford shoes",
+   "zh": "牛津鞋",
+   "source": "female/footwear.json#17"
+  },
+  {
+   "id": "female.footwear.brogues",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "brogues",
+   "zh": "布洛克鞋",
+   "source": "female/footwear.json#18"
+  },
+  {
+   "id": "female.footwear.derby_shoes",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "derby shoes",
+   "zh": "德比鞋",
+   "source": "female/footwear.json#19"
+  },
+  {
+   "id": "female.footwear.chelsea_boots",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "chelsea boots",
+   "zh": "切尔西靴",
+   "source": "female/footwear.json#20"
+  },
+  {
+   "id": "female.footwear.combat_boots",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "combat boots",
+   "zh": "战斗靴",
+   "source": "female/footwear.json#21"
+  },
+  {
+   "id": "female.footwear.hiking_boots",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "hiking boots",
+   "zh": "登山靴",
+   "source": "female/footwear.json#22"
+  },
+  {
+   "id": "female.footwear.work_boots",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "work boots",
+   "zh": "工装靴",
+   "source": "female/footwear.json#23"
+  },
+  {
+   "id": "female.footwear.ankle_boots",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "ankle boots",
+   "zh": "短靴",
+   "source": "female/footwear.json#24"
+  },
+  {
+   "id": "female.footwear.tactical_boots",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "tactical boots",
+   "zh": "战术靴",
+   "source": "female/footwear.json#25"
+  },
+  {
+   "id": "female.footwear.hiking_shoes",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "hiking shoes",
+   "zh": "徒步鞋",
+   "source": "female/footwear.json#26"
+  },
+  {
+   "id": "female.footwear.high_heels",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "high heels",
+   "zh": "高跟鞋",
+   "source": "female/footwear.json#27"
+  },
+  {
+   "id": "female.footwear.stilettos",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "stilettos",
+   "zh": "细高跟",
+   "source": "female/footwear.json#28"
+  },
+  {
+   "id": "female.footwear.kitten_heels",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "kitten heels",
+   "zh": "小猫跟",
+   "source": "female/footwear.json#29"
+  },
+  {
+   "id": "female.footwear.platform_heels",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "platform heels",
+   "zh": "厚底高跟",
+   "source": "female/footwear.json#30"
+  },
+  {
+   "id": "female.footwear.strappy_heels",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "strappy heels",
+   "zh": "绑带高跟",
+   "source": "female/footwear.json#31"
+  },
+  {
+   "id": "female.footwear.wedges",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "wedges",
+   "zh": "坡跟鞋",
+   "source": "female/footwear.json#32"
+  },
+  {
+   "id": "female.footwear.ballet_flats",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "ballet flats",
+   "zh": "芭蕾平底鞋",
+   "source": "female/footwear.json#33"
+  },
+  {
+   "id": "female.footwear.mary_janes",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "mary janes",
+   "zh": "玛丽珍鞋",
+   "source": "female/footwear.json#34"
+  },
+  {
+   "id": "female.footwear.knee_high_boots",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "knee-high boots",
+   "zh": "及膝长靴",
+   "source": "female/footwear.json#35"
+  },
+  {
+   "id": "female.footwear.rubber_rain_boots",
+   "group": "footwear",
+   "subgroup": "female",
+   "en": "rubber rain boots",
+   "zh": "橡胶雨靴",
+   "source": "female/footwear.json#36"
+  },
+  {
+   "id": "female.hair_color.jet_black",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "jet black",
+   "zh": "乌黑",
+   "source": "female/hair_color.json#0"
+  },
+  {
+   "id": "female.hair_color.dark_brown",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "dark brown",
+   "zh": "深棕",
+   "source": "female/hair_color.json#1"
+  },
+  {
+   "id": "female.hair_color.chestnut_brown",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "chestnut brown",
+   "zh": "栗棕",
+   "source": "female/hair_color.json#2"
+  },
+  {
+   "id": "female.hair_color.warm_brown",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "warm brown",
+   "zh": "暖棕",
+   "source": "female/hair_color.json#3"
+  },
+  {
+   "id": "female.hair_color.auburn",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "auburn",
+   "zh": "赤褐",
+   "source": "female/hair_color.json#4"
+  },
+  {
+   "id": "female.hair_color.copper_red",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "copper red",
+   "zh": "铜红",
+   "source": "female/hair_color.json#5"
+  },
+  {
+   "id": "female.hair_color.strawberry_blonde",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "strawberry blonde",
+   "zh": "草莓金",
+   "source": "female/hair_color.json#6"
+  },
+  {
+   "id": "female.hair_color.warm_honey",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "warm honey blonde",
+   "zh": "暖蜜金",
+   "source": "female/hair_color.json#7"
+  },
+  {
+   "id": "female.hair_color.golden_blonde",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "golden blonde",
+   "zh": "金色",
+   "source": "female/hair_color.json#8"
+  },
+  {
+   "id": "female.hair_color.ash_blonde",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "ash blonde",
+   "zh": "亚麻金",
+   "source": "female/hair_color.json#9"
+  },
+  {
+   "id": "female.hair_color.platinum_blonde",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "platinum blonde",
+   "zh": "铂金",
+   "source": "female/hair_color.json#10"
+  },
+  {
+   "id": "female.hair_color.salt_and_pepper",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "salt-and-pepper",
+   "zh": "花白",
+   "source": "female/hair_color.json#11"
+  },
+  {
+   "id": "female.hair_color.silver",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "silver",
+   "zh": "银白",
+   "source": "female/hair_color.json#12"
+  },
+  {
+   "id": "female.hair_color.ash_grey",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "ash grey",
+   "zh": "灰白",
+   "source": "female/hair_color.json#13"
+  },
+  {
+   "id": "female.hair_color.white",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "white",
+   "zh": "纯白",
+   "source": "female/hair_color.json#14"
+  },
+  {
+   "id": "female.hair_color.brown",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "brown",
+   "zh": "棕色",
+   "source": "female/hair_color.json#15"
+  },
+  {
+   "id": "female.hair_color.light_brown",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "light brown",
+   "zh": "浅棕",
+   "source": "female/hair_color.json#16"
+  },
+  {
+   "id": "female.hair_color.medium_brown",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "medium brown",
+   "zh": "中棕",
+   "source": "female/hair_color.json#17"
+  },
+  {
+   "id": "female.hair_color.blonde",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "blonde",
+   "zh": "金棕",
+   "source": "female/hair_color.json#18"
+  },
+  {
+   "id": "female.hair_color.light_blonde",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "light blonde",
+   "zh": "浅金",
+   "source": "female/hair_color.json#19"
+  },
+  {
+   "id": "female.hair_color.dark_blonde",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "dark blonde",
+   "zh": "深金",
+   "source": "female/hair_color.json#20"
+  },
+  {
+   "id": "female.hair_color.sandy",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "sandy blonde",
+   "zh": "沙金",
+   "source": "female/hair_color.json#21"
+  },
+  {
+   "id": "female.hair_color.dark_red",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "dark red",
+   "zh": "深红",
+   "source": "female/hair_color.json#22"
+  },
+  {
+   "id": "female.hair_color.dark_grey",
+   "group": "hair_color",
+   "subgroup": "female",
+   "en": "dark grey",
+   "zh": "深灰",
+   "source": "female/hair_color.json#23"
+  },
+  {
+   "id": "female.hair_length.shaved",
+   "group": "hair_length",
+   "subgroup": "female",
+   "en": "shaved",
+   "zh": "剃光",
+   "source": "female/hair_length.json#0"
+  },
+  {
+   "id": "female.hair_length.very_short",
+   "group": "hair_length",
+   "subgroup": "female",
+   "en": "very short",
+   "zh": "极短",
+   "source": "female/hair_length.json#1"
+  },
+  {
+   "id": "female.hair_length.short",
+   "group": "hair_length",
+   "subgroup": "female",
+   "en": "short",
+   "zh": "短发",
+   "source": "female/hair_length.json#2"
+  },
+  {
+   "id": "female.hair_length.ear_length",
+   "group": "hair_length",
+   "subgroup": "female",
+   "en": "ear length",
+   "zh": "齐耳",
+   "source": "female/hair_length.json#3"
+  },
+  {
+   "id": "female.hair_length.chin_length",
+   "group": "hair_length",
+   "subgroup": "female",
+   "en": "chin length",
+   "zh": "齐下巴",
+   "source": "female/hair_length.json#4"
+  },
+  {
+   "id": "female.hair_length.medium",
+   "group": "hair_length",
+   "subgroup": "female",
+   "en": "medium length",
+   "zh": "中长",
+   "source": "female/hair_length.json#5"
+  },
+  {
+   "id": "female.hair_length.shoulder",
+   "group": "hair_length",
+   "subgroup": "female",
+   "en": "shoulder length",
+   "zh": "齐肩",
+   "source": "female/hair_length.json#6"
+  },
+  {
+   "id": "female.hair_length.long",
+   "group": "hair_length",
+   "subgroup": "female",
+   "en": "long",
+   "zh": "长发",
+   "source": "female/hair_length.json#7"
+  },
+  {
+   "id": "female.hair_length.very_long",
+   "group": "hair_length",
+   "subgroup": "female",
+   "en": "very long",
+   "zh": "及腰长发",
+   "source": "female/hair_length.json#8"
+  },
+  {
+   "id": "female.hair_style.cropped_short",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "in a short crop",
+   "zh": "短寸",
+   "source": "female/hair_style.json#0"
+  },
+  {
+   "id": "female.hair_style.pixie",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "pixie cut",
+   "zh": "精灵短发",
+   "source": "female/hair_style.json#1"
+  },
+  {
+   "id": "female.hair_style.textured_crop",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "textured crop",
+   "zh": "纹理短发",
+   "source": "female/hair_style.json#2"
+  },
+  {
+   "id": "female.hair_style.chin_length_bob",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "in a chin-length bob",
+   "zh": "齐下巴波波头",
+   "source": "female/hair_style.json#3"
+  },
+  {
+   "id": "female.hair_style.jaw_length_bob",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "jaw-length bob",
+   "zh": "齐颌波波头",
+   "source": "female/hair_style.json#4"
+  },
+  {
+   "id": "female.hair_style.layered",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "layered",
+   "zh": "层次剪",
+   "source": "female/hair_style.json#5"
+  },
+  {
+   "id": "female.hair_style.loose_waves",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "loose waves",
+   "zh": "松散波浪",
+   "source": "female/hair_style.json#6"
+  },
+  {
+   "id": "female.hair_style.loose_curls",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "loose curls",
+   "zh": "松散卷发",
+   "source": "female/hair_style.json#7"
+  },
+  {
+   "id": "female.hair_style.tight_curls",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "tight curls",
+   "zh": "紧致卷发",
+   "source": "female/hair_style.json#8"
+  },
+  {
+   "id": "female.hair_style.coiled_natural",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "coiled natural",
+   "zh": "自然紧密卷",
+   "source": "female/hair_style.json#9"
+  },
+  {
+   "id": "female.hair_style.locs",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "locs",
+   "zh": "脏辫",
+   "source": "female/hair_style.json#10"
+  },
+  {
+   "id": "female.hair_style.braids",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "braids",
+   "zh": "编发",
+   "source": "female/hair_style.json#11"
+  },
+  {
+   "id": "female.hair_style.cornrows",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "cornrows",
+   "zh": "玉米辫",
+   "source": "female/hair_style.json#12"
+  },
+  {
+   "id": "female.hair_style.bun",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "bun",
+   "zh": "丸子头",
+   "source": "female/hair_style.json#13"
+  },
+  {
+   "id": "female.hair_style.high_ponytail",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "in a high ponytail",
+   "zh": "高马尾",
+   "source": "female/hair_style.json#14"
+  },
+  {
+   "id": "female.hair_style.low_ponytail",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "low ponytail",
+   "zh": "低马尾",
+   "source": "female/hair_style.json#15"
+  },
+  {
+   "id": "female.hair_style.braid_over_shoulder",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "braid over shoulder",
+   "zh": "侧搭辫",
+   "source": "female/hair_style.json#16"
+  },
+  {
+   "id": "female.hair_style.half_up",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "half up half down",
+   "zh": "半扎半放",
+   "source": "female/hair_style.json#17"
+  },
+  {
+   "id": "female.hair_style.messy",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "messy",
+   "zh": "凌乱",
+   "source": "female/hair_style.json#18"
+  },
+  {
+   "id": "female.hair_style.pulled_back_loose",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "loosely pulled back",
+   "zh": "松散后梳",
+   "source": "female/hair_style.json#19"
+  },
+  {
+   "id": "female.hair_style.curtain_bangs",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "with curtain bangs",
+   "zh": "八字刘海",
+   "source": "female/hair_style.json#20"
+  },
+  {
+   "id": "female.hair_style.space_buns",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "space buns",
+   "zh": "双丸子头",
+   "source": "female/hair_style.json#21"
+  },
+  {
+   "id": "female.hair_style.twist_out",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "in a twist-out",
+   "zh": "扭转蓬松卷",
+   "source": "female/hair_style.json#22"
+  },
+  {
+   "id": "female.hair_style.straight",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "straight",
+   "zh": "直发",
+   "source": "female/hair_style.json#23"
+  },
+  {
+   "id": "female.hair_style.mohawk",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "mohawk",
+   "zh": "莫西干",
+   "source": "female/hair_style.json#24"
+  },
+  {
+   "id": "female.hair_style.faux_hawk",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "faux hawk",
+   "zh": "仿莫西干",
+   "source": "female/hair_style.json#25"
+  },
+  {
+   "id": "female.hair_style.afro",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "afro",
+   "zh": "爆炸头",
+   "source": "female/hair_style.json#26"
+  },
+  {
+   "id": "female.hair_style.blunt_cut",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "blunt cut",
+   "zh": "齐平剪",
+   "source": "female/hair_style.json#27"
+  },
+  {
+   "id": "female.hair_style.shag",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "shag cut",
+   "zh": "碎层次剪",
+   "source": "female/hair_style.json#28"
+  },
+  {
+   "id": "female.hair_style.wolf_cut",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "wolf cut",
+   "zh": "狼尾剪",
+   "source": "female/hair_style.json#29"
+  },
+  {
+   "id": "female.hair_style.wispy",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "wispy",
+   "zh": "细碎",
+   "source": "female/hair_style.json#30"
+  },
+  {
+   "id": "female.hair_style.french_braid",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "french braid",
+   "zh": "法式辫",
+   "source": "female/hair_style.json#31"
+  },
+  {
+   "id": "female.hair_style.fishtail_braid",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "fishtail braid",
+   "zh": "鱼骨辫",
+   "source": "female/hair_style.json#32"
+  },
+  {
+   "id": "female.hair_style.updo",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "updo",
+   "zh": "盘发",
+   "source": "female/hair_style.json#33"
+  },
+  {
+   "id": "female.hair_style.chignon",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "chignon",
+   "zh": "低发髻",
+   "source": "female/hair_style.json#34"
+  },
+  {
+   "id": "female.hair_style.mullet",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "mullet",
+   "zh": "鲻鱼头",
+   "source": "female/hair_style.json#35"
+  },
+  {
+   "id": "female.hair_style.two_strand_twists",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "in two-strand twists",
+   "zh": "双股扭辫",
+   "source": "female/hair_style.json#36"
+  },
+  {
+   "id": "female.hair_style.bantu_knots",
+   "group": "hair_style",
+   "subgroup": "female",
+   "en": "in Bantu knots",
+   "zh": "班图结",
+   "source": "female/hair_style.json#37"
+  },
+  {
+   "id": "female.makeup.none",
+   "group": "makeup",
+   "subgroup": "female",
+   "en": "none",
+   "zh": "无",
+   "source": "female/makeup.json#0"
+  },
+  {
+   "id": "female.makeup.natural_makeup",
+   "group": "makeup",
+   "subgroup": "female",
+   "en": "natural makeup",
+   "zh": "自然妆",
+   "source": "female/makeup.json#1"
+  },
+  {
+   "id": "female.makeup.minimal_makeup",
+   "group": "makeup",
+   "subgroup": "female",
+   "en": "minimal makeup",
+   "zh": "极少妆容",
+   "source": "female/makeup.json#2"
+  },
+  {
+   "id": "female.makeup.bold_makeup",
+   "group": "makeup",
+   "subgroup": "female",
+   "en": "bold makeup",
+   "zh": "浓妆",
+   "source": "female/makeup.json#3"
+  },
+  {
+   "id": "female.makeup.smokey_eye",
+   "group": "makeup",
+   "subgroup": "female",
+   "en": "a smokey eye",
+   "zh": "烟熏眼妆",
+   "source": "female/makeup.json#4"
+  },
+  {
+   "id": "female.makeup.winged_eyeliner",
+   "group": "makeup",
+   "subgroup": "female",
+   "en": "winged eyeliner",
+   "zh": "上扬眼线（猫眼线）",
+   "source": "female/makeup.json#5"
+  },
+  {
+   "id": "female.makeup.red_lipstick",
+   "group": "makeup",
+   "subgroup": "female",
+   "en": "red lipstick",
+   "zh": "红唇",
+   "source": "female/makeup.json#6"
+  },
+  {
+   "id": "female.makeup.bold_lipstick",
+   "group": "makeup",
+   "subgroup": "female",
+   "en": "bold lipstick",
+   "zh": "浓艳唇色",
+   "source": "female/makeup.json#7"
+  },
+  {
+   "id": "female.mouth_shape.full_lips",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "full lips",
+   "zh": "丰唇",
+   "source": "female/mouth_shape.json#0"
+  },
+  {
+   "id": "female.mouth_shape.thin_lips",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "thin lips",
+   "zh": "薄唇",
+   "source": "female/mouth_shape.json#1"
+  },
+  {
+   "id": "female.mouth_shape.wide_mouth",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "wide mouth",
+   "zh": "宽嘴",
+   "source": "female/mouth_shape.json#2"
+  },
+  {
+   "id": "female.mouth_shape.narrow_mouth",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "narrow mouth",
+   "zh": "窄嘴",
+   "source": "female/mouth_shape.json#3"
+  },
+  {
+   "id": "female.mouth_shape.bow_shaped_lips",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "bow-shaped lips",
+   "zh": "弓形唇",
+   "source": "female/mouth_shape.json#4"
+  },
+  {
+   "id": "female.mouth_shape.downturned_mouth",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "downturned mouth",
+   "zh": "嘴角下垂",
+   "source": "female/mouth_shape.json#5"
+  },
+  {
+   "id": "female.mouth_shape.upturned_mouth",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "naturally upturned mouth",
+   "zh": "嘴角天然上翘",
+   "source": "female/mouth_shape.json#6"
+  },
+  {
+   "id": "female.mouth_shape.defined_cupids_bow",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "defined cupid's bow",
+   "zh": "唇峰清晰",
+   "source": "female/mouth_shape.json#7"
+  },
+  {
+   "id": "female.mouth_shape.heart_shaped_lips",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "heart-shaped lips",
+   "zh": "心形唇",
+   "source": "female/mouth_shape.json#8"
+  },
+  {
+   "id": "female.mouth_shape.rosebud_lips",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "rosebud lips",
+   "zh": "玫瑰蓓蕾唇",
+   "source": "female/mouth_shape.json#9"
+  },
+  {
+   "id": "female.mouth_shape.prominent_lower_lip",
+   "group": "mouth_shape",
+   "subgroup": "female",
+   "en": "prominent lower lip",
+   "zh": "下唇突出",
+   "source": "female/mouth_shape.json#10"
+  },
+  {
+   "id": "female.nose_shape.straight_nose",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "straight nose",
+   "zh": "直鼻",
+   "source": "female/nose_shape.json#0"
+  },
+  {
+   "id": "female.nose_shape.upturned_nose",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "upturned nose",
+   "zh": "上翘鼻",
+   "source": "female/nose_shape.json#1"
+  },
+  {
+   "id": "female.nose_shape.button_nose",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "button nose",
+   "zh": "小圆鼻（纽扣鼻）",
+   "source": "female/nose_shape.json#2"
+  },
+  {
+   "id": "female.nose_shape.broad_nose",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "broad nose",
+   "zh": "宽鼻",
+   "source": "female/nose_shape.json#3"
+  },
+  {
+   "id": "female.nose_shape.aquiline_nose",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "aquiline nose",
+   "zh": "鹰钩鼻",
+   "source": "female/nose_shape.json#4"
+  },
+  {
+   "id": "female.nose_shape.narrow_nose",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "narrow nose",
+   "zh": "窄鼻",
+   "source": "female/nose_shape.json#5"
+  },
+  {
+   "id": "female.nose_shape.crooked_nose",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "crooked nose",
+   "zh": "歪鼻",
+   "source": "female/nose_shape.json#6"
+  },
+  {
+   "id": "female.nose_shape.flat_nose",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "flat nose",
+   "zh": "塌鼻",
+   "source": "female/nose_shape.json#7"
+  },
+  {
+   "id": "female.nose_shape.rounded_nose_tip",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "rounded nose tip",
+   "zh": "鼻头圆润",
+   "source": "female/nose_shape.json#8"
+  },
+  {
+   "id": "female.nose_shape.high_nose_bridge",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "high nose bridge",
+   "zh": "高鼻梁",
+   "source": "female/nose_shape.json#9"
+  },
+  {
+   "id": "female.nose_shape.low_nose_bridge",
+   "group": "nose_shape",
+   "subgroup": "female",
+   "en": "low nose bridge",
+   "zh": "低鼻梁",
+   "source": "female/nose_shape.json#10"
+  },
+  {
+   "id": "female.shoulders.narrow",
+   "group": "shoulders",
+   "subgroup": "female",
+   "en": "narrow shoulders",
+   "zh": "窄肩",
+   "source": "female/shoulders.json#0"
+  },
+  {
+   "id": "female.shoulders.average",
+   "group": "shoulders",
+   "subgroup": "female",
+   "en": "average shoulders",
+   "zh": "中等肩宽",
+   "source": "female/shoulders.json#1"
+  },
+  {
+   "id": "female.shoulders.broad",
+   "group": "shoulders",
+   "subgroup": "female",
+   "en": "broad shoulders",
+   "zh": "宽肩",
+   "source": "female/shoulders.json#2"
+  },
+  {
+   "id": "female.shoulders.sloping",
+   "group": "shoulders",
+   "subgroup": "female",
+   "en": "sloping shoulders",
+   "zh": "溜肩",
+   "source": "female/shoulders.json#3"
+  },
+  {
+   "id": "female.shoulders.square",
+   "group": "shoulders",
+   "subgroup": "female",
+   "en": "square shoulders",
+   "zh": "方肩（直角肩）",
+   "source": "female/shoulders.json#4"
+  },
+  {
+   "id": "female.shoulders.soft",
+   "group": "shoulders",
+   "subgroup": "female",
+   "en": "rounded shoulders",
+   "zh": "圆肩",
+   "source": "female/shoulders.json#5"
+  },
+  {
+   "id": "male.body_type.slight",
+   "group": "body_type",
+   "subgroup": "male",
+   "en": "slight build",
+   "zh": "单薄体型",
+   "source": "male/body_type.json#3"
+  },
+  {
+   "id": "male.body_type.medium_build",
+   "group": "body_type",
+   "subgroup": "male",
+   "en": "medium build",
+   "zh": "中等体格",
+   "source": "male/body_type.json#5"
+  },
+  {
+   "id": "male.body_type.compact",
+   "group": "body_type",
+   "subgroup": "male",
+   "en": "compact build",
+   "zh": "紧凑结实体型",
+   "source": "male/body_type.json#13"
+  },
+  {
+   "id": "male.clothing.flannel_shirt",
+   "group": "clothing",
+   "subgroup": "male",
+   "en": "a flannel shirt",
+   "zh": "法兰绒衬衫",
+   "source": "male/clothing.json#3"
+  },
+  {
+   "id": "male.clothing.polo_shirt",
+   "group": "clothing",
+   "subgroup": "male",
+   "en": "a polo shirt",
+   "zh": "Polo衫",
+   "source": "male/clothing.json#4"
+  },
+  {
+   "id": "male.clothing.henley_shirt",
+   "group": "clothing",
+   "subgroup": "male",
+   "en": "a henley shirt",
+   "zh": "亨利衫",
+   "source": "male/clothing.json#5"
+  },
+  {
+   "id": "male.clothing.work_shirt",
+   "group": "clothing",
+   "subgroup": "male",
+   "en": "a work shirt",
+   "zh": "工装衬衫",
+   "source": "male/clothing.json#6"
+  },
+  {
+   "id": "male.clothing.crew_neck_sweater",
+   "group": "clothing",
+   "subgroup": "male",
+   "en": "a crew-neck sweater",
+   "zh": "圆领毛衣",
+   "source": "male/clothing.json#9"
+  },
+  {
+   "id": "male.clothing.bomber_jacket",
+   "group": "clothing",
+   "subgroup": "male",
+   "en": "a bomber jacket",
+   "zh": "飞行员夹克",
+   "source": "male/clothing.json#13"
+  },
+  {
+   "id": "male.clothing.parka",
+   "group": "clothing",
+   "subgroup": "male",
+   "en": "a parka",
+   "zh": "派克大衣",
+   "source": "male/clothing.json#15"
+  },
+  {
+   "id": "male.clothing.wool_overcoat",
+   "group": "clothing",
+   "subgroup": "male",
+   "en": "a wool overcoat",
+   "zh": "羊毛长大衣",
+   "source": "male/clothing.json#17"
+  },
+  {
+   "id": "male.clothing.three_piece_suit",
+   "group": "clothing",
+   "subgroup": "male",
+   "en": "a three-piece suit",
+   "zh": "三件套西装",
+   "source": "male/clothing.json#20"
+  },
+  {
+   "id": "male.clothing.tracksuit",
+   "group": "clothing",
+   "subgroup": "male",
+   "en": "a tracksuit",
+   "zh": "运动套装",
+   "source": "male/clothing.json#21"
+  },
+  {
+   "id": "male.face_feature.heavy_brow",
+   "group": "face_feature",
+   "subgroup": "male",
+   "en": "a heavy brow",
+   "zh": "眉骨厚重",
+   "source": "male/face_feature.json#0"
+  },
+  {
+   "id": "male.face_feature.scar_through_eyebrow",
+   "group": "face_feature",
+   "subgroup": "male",
+   "en": "a scar through one eyebrow",
+   "zh": "一侧眉毛上的疤",
+   "source": "male/face_feature.json#1"
+  },
+  {
+   "id": "male.face_feature.cleft_chin",
+   "group": "face_feature",
+   "subgroup": "male",
+   "en": "a cleft chin",
+   "zh": "美人沟下巴",
+   "source": "male/face_feature.json#3"
+  },
+  {
+   "id": "male.face_feature.strong_jaw",
+   "group": "face_feature",
+   "subgroup": "male",
+   "en": "a strong, defined jaw",
+   "zh": "下颌线硬朗分明",
+   "source": "male/face_feature.json#4"
+  },
+  {
+   "id": "male.face_feature.mole_on_cheek",
+   "group": "face_feature",
+   "subgroup": "male",
+   "en": "a mole on one cheek",
+   "zh": "一侧脸颊的痣",
+   "source": "male/face_feature.json#7"
+  },
+  {
+   "id": "male.face_feature.birthmark_on_jaw",
+   "group": "face_feature",
+   "subgroup": "male",
+   "en": "a birthmark on the jaw",
+   "zh": "下颌处的胎记",
+   "source": "male/face_feature.json#8"
+  },
+  {
+   "id": "male.face_shape.rectangular",
+   "group": "face_shape",
+   "subgroup": "male",
+   "en": "rectangular",
+   "zh": "长方脸",
+   "source": "male/face_shape.json#2"
+  },
+  {
+   "id": "male.facial_hair.light_stubble",
+   "group": "facial_hair",
+   "subgroup": "male",
+   "en": "light stubble",
+   "zh": "浅胡渣",
+   "source": "male/facial_hair.json#1"
+  },
+  {
+   "id": "male.facial_hair.heavy_stubble",
+   "group": "facial_hair",
+   "subgroup": "male",
+   "en": "heavy stubble",
+   "zh": "浓密胡渣",
+   "source": "male/facial_hair.json#2"
+  },
+  {
+   "id": "male.facial_hair.short_beard",
+   "group": "facial_hair",
+   "subgroup": "male",
+   "en": "a short beard",
+   "zh": "短须",
+   "source": "male/facial_hair.json#3"
+  },
+  {
+   "id": "male.facial_hair.full_beard",
+   "group": "facial_hair",
+   "subgroup": "male",
+   "en": "a full beard",
+   "zh": "络腮全须",
+   "source": "male/facial_hair.json#4"
+  },
+  {
+   "id": "male.facial_hair.goatee",
+   "group": "facial_hair",
+   "subgroup": "male",
+   "en": "a goatee",
+   "zh": "山羊胡",
+   "source": "male/facial_hair.json#5"
+  },
+  {
+   "id": "male.facial_hair.moustache",
+   "group": "facial_hair",
+   "subgroup": "male",
+   "en": "a moustache",
+   "zh": "八字胡",
+   "source": "male/facial_hair.json#6"
+  },
+  {
+   "id": "male.facial_hair.circle_beard",
+   "group": "facial_hair",
+   "subgroup": "male",
+   "en": "a circle beard",
+   "zh": "环形须（八字胡＋山羊胡）",
+   "source": "male/facial_hair.json#7"
+  },
+  {
+   "id": "male.facial_hair.van_dyke",
+   "group": "facial_hair",
+   "subgroup": "male",
+   "en": "a van dyke beard",
+   "zh": "范戴克式须（van dyke）",
+   "source": "male/facial_hair.json#8"
+  },
+  {
+   "id": "male.facial_hair.mutton_chops",
+   "group": "facial_hair",
+   "subgroup": "male",
+   "en": "mutton chop sideburns",
+   "zh": "羊排状络腮鬓（mutton chop）",
+   "source": "male/facial_hair.json#9"
+  },
+  {
+   "id": "male.facial_hair.soul_patch",
+   "group": "facial_hair",
+   "subgroup": "male",
+   "en": "a soul patch",
+   "zh": "下唇小胡（soul patch）",
+   "source": "male/facial_hair.json#10"
+  },
+  {
+   "id": "male.hair_color.warm_honey",
+   "group": "hair_color",
+   "subgroup": "male",
+   "en": "honey blonde",
+   "zh": "蜜金",
+   "source": "male/hair_color.json#6"
+  },
+  {
+   "id": "male.hair_color.red",
+   "group": "hair_color",
+   "subgroup": "male",
+   "en": "red",
+   "zh": "红发",
+   "source": "male/hair_color.json#20"
+  },
+  {
+   "id": "male.hair_style.buzz_cut",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "in a buzz cut",
+   "zh": "寸头",
+   "source": "male/hair_style.json#0"
+  },
+  {
+   "id": "male.hair_style.crew_cut",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "crew cut",
+   "zh": "平头",
+   "source": "male/hair_style.json#1"
+  },
+  {
+   "id": "male.hair_style.undercut",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "undercut",
+   "zh": "侧削",
+   "source": "male/hair_style.json#3"
+  },
+  {
+   "id": "male.hair_style.slicked_back",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "slicked back",
+   "zh": "背头",
+   "source": "male/hair_style.json#4"
+  },
+  {
+   "id": "male.hair_style.side_part",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "side part",
+   "zh": "侧分",
+   "source": "male/hair_style.json#5"
+  },
+  {
+   "id": "male.hair_style.quiff",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "quiff",
+   "zh": "前梳蓬松",
+   "source": "male/hair_style.json#6"
+  },
+  {
+   "id": "male.hair_style.pompadour",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "pompadour",
+   "zh": "大背头",
+   "source": "male/hair_style.json#7"
+  },
+  {
+   "id": "male.hair_style.messy_medium",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "in a tousled medium cut",
+   "zh": "中长凌乱剪",
+   "source": "male/hair_style.json#8"
+  },
+  {
+   "id": "male.hair_style.curly_medium",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "medium curly",
+   "zh": "中长卷",
+   "source": "male/hair_style.json#9"
+  },
+  {
+   "id": "male.hair_style.locs_short",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "short locs",
+   "zh": "短脏辫",
+   "source": "male/hair_style.json#11"
+  },
+  {
+   "id": "male.hair_style.locs_long",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "in long locs",
+   "zh": "长脏辫",
+   "source": "male/hair_style.json#12"
+  },
+  {
+   "id": "male.hair_style.bun",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "in a bun",
+   "zh": "盘成发髻",
+   "source": "male/hair_style.json#14"
+  },
+  {
+   "id": "male.hair_style.braids_short",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "short braids",
+   "zh": "短辫",
+   "source": "male/hair_style.json#16"
+  },
+  {
+   "id": "male.hair_style.taper_fade",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "in a taper fade",
+   "zh": "渐变两侧",
+   "source": "male/hair_style.json#17"
+  },
+  {
+   "id": "male.hair_style.skin_fade",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "skin fade",
+   "zh": "贴皮渐变",
+   "source": "male/hair_style.json#18"
+  },
+  {
+   "id": "male.hair_style.curly",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "curly",
+   "zh": "卷发",
+   "source": "male/hair_style.json#20"
+  },
+  {
+   "id": "male.hair_style.wavy",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "wavy",
+   "zh": "微卷",
+   "source": "male/hair_style.json#21"
+  },
+  {
+   "id": "male.hair_style.caesar_cut",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "caesar cut",
+   "zh": "凯撒剪",
+   "source": "male/hair_style.json#25"
+  },
+  {
+   "id": "male.hair_style.french_crop",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "french crop",
+   "zh": "法式短发",
+   "source": "male/hair_style.json#26"
+  },
+  {
+   "id": "male.hair_style.bowl_cut",
+   "group": "hair_style",
+   "subgroup": "male",
+   "en": "bowl cut",
+   "zh": "锅盖头",
+   "source": "male/hair_style.json#27"
+  },
+  {
+   "id": "male.makeup.subtle_concealer",
+   "group": "makeup",
+   "subgroup": "male",
+   "en": "subtle concealer",
+   "zh": "薄薄遮瑕",
+   "source": "male/makeup.json#1"
+  },
+  {
+   "id": "male.makeup.eyeliner",
+   "group": "makeup",
+   "subgroup": "male",
+   "en": "black eyeliner",
+   "zh": "黑色眼线",
+   "source": "male/makeup.json#2"
+  },
+  {
+   "id": "male.nose_shape.curved_nose_bridge",
+   "group": "nose_shape",
+   "subgroup": "male",
+   "en": "curved nose bridge",
+   "zh": "弧线鼻梁",
+   "source": "male/nose_shape.json#4"
+  },
+  {
+   "id": "male.nose_shape.snub_nose",
+   "group": "nose_shape",
+   "subgroup": "male",
+   "en": "snub nose",
+   "zh": "短翘鼻",
+   "source": "male/nose_shape.json#5"
+  },
+  {
+   "id": "male.nose_shape.upturned_nose",
+   "group": "nose_shape",
+   "subgroup": "male",
+   "en": "slightly upturned nose",
+   "zh": "微翘鼻",
+   "source": "male/nose_shape.json#8"
+  },
+  {
+   "id": "male.shoulders.muscular",
+   "group": "shoulders",
+   "subgroup": "male",
+   "en": "muscular shoulders",
+   "zh": "肌肉感的肩",
+   "source": "male/shoulders.json#5"
+  },
+  {
+   "id": "shared.accessories.none",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "none",
+   "zh": "无",
+   "source": "shared/accessories.json#0"
+  },
+  {
+   "id": "shared.accessories.glasses",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "glasses",
+   "zh": "眼镜",
+   "source": "shared/accessories.json#1"
+  },
+  {
+   "id": "shared.accessories.thin_framed_glasses",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "thin-framed glasses",
+   "zh": "细框眼镜",
+   "source": "shared/accessories.json#2"
+  },
+  {
+   "id": "shared.accessories.round_glasses",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "round glasses",
+   "zh": "圆框眼镜",
+   "source": "shared/accessories.json#3"
+  },
+  {
+   "id": "shared.accessories.thick_framed_glasses",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "thick-framed glasses",
+   "zh": "粗框眼镜",
+   "source": "shared/accessories.json#4"
+  },
+  {
+   "id": "shared.accessories.reading_glasses",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "reading glasses",
+   "zh": "老花镜",
+   "source": "shared/accessories.json#5"
+  },
+  {
+   "id": "shared.accessories.sunglasses",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "sunglasses",
+   "zh": "墨镜",
+   "source": "shared/accessories.json#6"
+  },
+  {
+   "id": "shared.accessories.aviator_sunglasses",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "aviator sunglasses",
+   "zh": "飞行员墨镜",
+   "source": "shared/accessories.json#7"
+  },
+  {
+   "id": "shared.accessories.stud_earrings",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "stud earrings",
+   "zh": "耳钉",
+   "source": "shared/accessories.json#8"
+  },
+  {
+   "id": "shared.accessories.hoop_earrings",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "hoop earrings",
+   "zh": "环状耳环",
+   "source": "shared/accessories.json#9"
+  },
+  {
+   "id": "shared.accessories.drop_earrings",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "drop earrings",
+   "zh": "垂坠耳环",
+   "source": "shared/accessories.json#10"
+  },
+  {
+   "id": "shared.accessories.ear_cuff",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "an ear cuff",
+   "zh": "耳骨夹",
+   "source": "shared/accessories.json#11"
+  },
+  {
+   "id": "shared.accessories.multiple_ear_piercings",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "multiple ear piercings",
+   "zh": "多个耳洞",
+   "source": "shared/accessories.json#12"
+  },
+  {
+   "id": "shared.accessories.small_ear_piercings",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "small stud earrings in both ears",
+   "zh": "双耳小耳钉",
+   "source": "shared/accessories.json#13"
+  },
+  {
+   "id": "shared.accessories.nose_ring",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a nose ring",
+   "zh": "鼻环",
+   "source": "shared/accessories.json#14"
+  },
+  {
+   "id": "shared.accessories.nose_stud",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a nose stud",
+   "zh": "鼻钉",
+   "source": "shared/accessories.json#15"
+  },
+  {
+   "id": "shared.accessories.septum_ring",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a septum ring",
+   "zh": "鼻中隔环",
+   "source": "shared/accessories.json#16"
+  },
+  {
+   "id": "shared.accessories.eyebrow_piercing",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "an eyebrow piercing",
+   "zh": "眉钉",
+   "source": "shared/accessories.json#17"
+  },
+  {
+   "id": "shared.accessories.labret_piercing",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a labret piercing",
+   "zh": "唇下钉",
+   "source": "shared/accessories.json#18"
+  },
+  {
+   "id": "shared.accessories.pendant_necklace",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a pendant necklace",
+   "zh": "吊坠项链",
+   "source": "shared/accessories.json#19"
+  },
+  {
+   "id": "shared.accessories.choker",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a choker",
+   "zh": "颈链（choker）",
+   "source": "shared/accessories.json#20"
+  },
+  {
+   "id": "shared.accessories.headscarf",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a headscarf",
+   "zh": "头巾",
+   "source": "shared/accessories.json#21"
+  },
+  {
+   "id": "shared.accessories.beanie",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a beanie",
+   "zh": "毛线帽",
+   "source": "shared/accessories.json#22"
+  },
+  {
+   "id": "shared.accessories.cap",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a cap",
+   "zh": "棒球帽",
+   "source": "shared/accessories.json#23"
+  },
+  {
+   "id": "shared.accessories.bindi",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a bindi",
+   "zh": "眉心点（bindi）",
+   "source": "shared/accessories.json#24"
+  },
+  {
+   "id": "shared.accessories.hearing_aids",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "small hearing aids",
+   "zh": "小型助听器",
+   "source": "shared/accessories.json#25"
+  },
+  {
+   "id": "shared.accessories.head_wrap",
+   "group": "accessories",
+   "subgroup": "shared",
+   "en": "a cloth head wrap",
+   "zh": "布包头",
+   "source": "shared/accessories.json#26"
+  },
+  {
+   "id": "shared.age.late_teens",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "skin still unlined, features not yet fully set",
+   "zh": "皮肤尚未起纹，五官还没完全定型",
+   "source": "shared/age.json#0"
+  },
+  {
+   "id": "shared.age.early_twenties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "skin still unlined, something unfinished about the face",
+   "zh": "皮肤紧致无纹，脸上还留着未完成感",
+   "source": "shared/age.json#2"
+  },
+  {
+   "id": "shared.age.mid_twenties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "the face still young but beginning to sharpen",
+   "zh": "面容仍年轻，轮廓刚刚开始清晰",
+   "source": "shared/age.json#6"
+  },
+  {
+   "id": "shared.age.mid_twenties#2",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "the last softness of youth just beginning to sharpen",
+   "zh": "青春最后的柔软正转为分明",
+   "source": "shared/age.json#8"
+  },
+  {
+   "id": "shared.age.late_twenties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "youth fading at the edges, the face becoming itself",
+   "zh": "青春从边缘褪去，面容渐渐长成自己",
+   "source": "shared/age.json#11"
+  },
+  {
+   "id": "shared.age.early_thirties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "a face beginning to settle into itself",
+   "zh": "面容正在定型",
+   "source": "shared/age.json#12"
+  },
+  {
+   "id": "shared.age.mid_thirties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "a face that had settled into itself",
+   "zh": "一张已经定下来的脸",
+   "source": "shared/age.json#15"
+  },
+  {
+   "id": "shared.age.mid_thirties#2",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "a face that had fully settled into itself",
+   "zh": "面容已经完全定型",
+   "source": "shared/age.json#17"
+  },
+  {
+   "id": "shared.age.late_thirties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "the first fine lines beginning to appear",
+   "zh": "开始出现第一道细纹",
+   "source": "shared/age.json#19"
+  },
+  {
+   "id": "shared.age.early_forties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "fine lines at the corners of the eyes, earned and unashamed",
+   "zh": "眼角有细纹，是挣来的，不必遮掩",
+   "source": "shared/age.json#22"
+  },
+  {
+   "id": "shared.age.mid_forties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "the face fully its own now, lines settled in",
+   "zh": "面容完全属于自己，纹路都已沉定",
+   "source": "shared/age.json#25"
+  },
+  {
+   "id": "shared.age.late_forties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "grey beginning at the temples, the face fully itself",
+   "zh": "鬓角开始泛灰，面容完全成形",
+   "source": "shared/age.json#28"
+  },
+  {
+   "id": "shared.age.early_fifties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "a weathered quality that suited them well",
+   "zh": "一种风霜感，反而很衬这张脸",
+   "source": "shared/age.json#32"
+  },
+  {
+   "id": "shared.age.mid_fifties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "deeply familiar with their own face by now",
+   "zh": "对自己的这张脸已十分熟悉",
+   "source": "shared/age.json#35"
+  },
+  {
+   "id": "shared.age.late_fifties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "a face that had been through things and showed it",
+   "zh": "一张经历过事、也写在脸上的脸",
+   "source": "shared/age.json#38"
+  },
+  {
+   "id": "shared.age.early_sixties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "deep lines that mapped a life fully lived",
+   "zh": "深纹刻满了一整段人生",
+   "source": "shared/age.json#42"
+  },
+  {
+   "id": "shared.age.mid_sixties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "age worn without apology, the face entirely its own",
+   "zh": "坦然承受岁月，这张脸完全属于自己",
+   "source": "shared/age.json#45"
+  },
+  {
+   "id": "shared.age.late_sixties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "a great stillness in the face, earned over decades",
+   "zh": "脸上有一种大沉静，是几十年换来的",
+   "source": "shared/age.json#48"
+  },
+  {
+   "id": "shared.age.early_seventies",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "translucent skin over sharp bones, still bright in the eyes",
+   "zh": "薄透的皮肤贴着清瘦的骨，眼神仍然明亮",
+   "source": "shared/age.json#52"
+  },
+  {
+   "id": "shared.age.mid_seventies",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "a great age worn with dignity and little vanity",
+   "zh": "高龄而体面，很少虚荣",
+   "source": "shared/age.json#55"
+  },
+  {
+   "id": "shared.age.late_seventies",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "the bones showing through the skin now, the eyes still sharp",
+   "zh": "骨头已从皮肤下显出，眼神依旧锐利",
+   "source": "shared/age.json#58"
+  },
+  {
+   "id": "shared.age.early_eighties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "a great age worn with quiet dignity",
+   "zh": "高龄而沉静端庄",
+   "source": "shared/age.json#62"
+  },
+  {
+   "id": "shared.age.mid_eighties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "very old now, but still unmistakably themselves",
+   "zh": "已经非常老了，但仍一眼便知是本人",
+   "source": "shared/age.json#65"
+  },
+  {
+   "id": "shared.age.late_eighties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "a face that had outlasted almost everything around it",
+   "zh": "一张比周围一切都活得久的脸",
+   "source": "shared/age.json#68"
+  },
+  {
+   "id": "shared.age.nineties",
+   "group": "age",
+   "subgroup": "shared",
+   "en": "ancient but present, the eyes undimmed",
+   "zh": "苍老却仍在场，眼睛并未黯淡",
+   "source": "shared/age.json#72"
+  },
+  {
+   "id": "shared.complexion.porcelain",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "very light neutral",
+   "zh": "极浅中性肤色",
+   "source": "shared/complexion.json#0"
+  },
+  {
+   "id": "shared.complexion.fair",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "fair",
+   "zh": "白皙",
+   "source": "shared/complexion.json#1"
+  },
+  {
+   "id": "shared.complexion.light",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "light",
+   "zh": "浅肤色",
+   "source": "shared/complexion.json#2"
+  },
+  {
+   "id": "shared.complexion.light_medium",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "light medium",
+   "zh": "浅中肤色",
+   "source": "shared/complexion.json#3"
+  },
+  {
+   "id": "shared.complexion.warm_beige",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "warm beige",
+   "zh": "暖米色",
+   "source": "shared/complexion.json#4"
+  },
+  {
+   "id": "shared.complexion.warm_olive",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "warm olive",
+   "zh": "暖橄榄色",
+   "source": "shared/complexion.json#5"
+  },
+  {
+   "id": "shared.complexion.olive",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "olive",
+   "zh": "橄榄色",
+   "source": "shared/complexion.json#6"
+  },
+  {
+   "id": "shared.complexion.medium",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "medium",
+   "zh": "中等肤色",
+   "source": "shared/complexion.json#7"
+  },
+  {
+   "id": "shared.complexion.warm_medium",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "warm medium",
+   "zh": "暖调中等肤色",
+   "source": "shared/complexion.json#8"
+  },
+  {
+   "id": "shared.complexion.tan",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "tan",
+   "zh": "棕褐（晒后）",
+   "source": "shared/complexion.json#9"
+  },
+  {
+   "id": "shared.complexion.golden_brown",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "golden brown",
+   "zh": "金棕",
+   "source": "shared/complexion.json#10"
+  },
+  {
+   "id": "shared.complexion.medium_brown",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "medium brown",
+   "zh": "中棕",
+   "source": "shared/complexion.json#11"
+  },
+  {
+   "id": "shared.complexion.deep_brown",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "deep brown",
+   "zh": "深棕",
+   "source": "shared/complexion.json#12"
+  },
+  {
+   "id": "shared.complexion.deep",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "very deep brown",
+   "zh": "极深棕",
+   "source": "shared/complexion.json#13"
+  },
+  {
+   "id": "shared.complexion.ebony",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "very deep neutral brown",
+   "zh": "极深中性棕",
+   "source": "shared/complexion.json#14"
+  },
+  {
+   "id": "shared.complexion.light_brown",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "light brown",
+   "zh": "浅棕",
+   "source": "shared/complexion.json#15"
+  },
+  {
+   "id": "shared.complexion.neutral_medium_brown",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "neutral medium brown",
+   "zh": "中性中棕",
+   "source": "shared/complexion.json#16"
+  },
+  {
+   "id": "shared.complexion.rich_dark_brown",
+   "group": "complexion",
+   "subgroup": "shared",
+   "en": "rich dark brown",
+   "zh": "浓郁深棕",
+   "source": "shared/complexion.json#17"
+  },
+  {
+   "id": "shared.expression.neutral",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "neutral",
+   "zh": "平静无表情",
+   "source": "shared/expression.json#0"
+  },
+  {
+   "id": "shared.expression.soft_smile",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a soft smile",
+   "zh": "浅浅一笑",
+   "source": "shared/expression.json#1"
+  },
+  {
+   "id": "shared.expression.warm_smile",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a warm smile",
+   "zh": "温暖微笑",
+   "source": "shared/expression.json#2"
+  },
+  {
+   "id": "shared.expression.serious",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a serious expression",
+   "zh": "严肃表情",
+   "source": "shared/expression.json#3"
+  },
+  {
+   "id": "shared.expression.stern",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a stern expression",
+   "zh": "严厉表情",
+   "source": "shared/expression.json#4"
+  },
+  {
+   "id": "shared.expression.pensive",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a pensive look",
+   "zh": "若有所思",
+   "source": "shared/expression.json#5"
+  },
+  {
+   "id": "shared.expression.contemplative",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a contemplative expression",
+   "zh": "沉思表情",
+   "source": "shared/expression.json#6"
+  },
+  {
+   "id": "shared.expression.confident",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a direct, relaxed gaze",
+   "zh": "放松的直视",
+   "source": "shared/expression.json#7"
+  },
+  {
+   "id": "shared.expression.relaxed",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a relaxed expression",
+   "zh": "放松表情",
+   "source": "shared/expression.json#8"
+  },
+  {
+   "id": "shared.expression.intense_gaze",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "an intense gaze",
+   "zh": "强烈凝视",
+   "source": "shared/expression.json#9"
+  },
+  {
+   "id": "shared.expression.focused",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a focused expression",
+   "zh": "专注表情",
+   "source": "shared/expression.json#10"
+  },
+  {
+   "id": "shared.expression.smirk",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a slight smirk",
+   "zh": "微微坏笑",
+   "source": "shared/expression.json#11"
+  },
+  {
+   "id": "shared.expression.raised_eyebrow",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "one eyebrow raised",
+   "zh": "单眉上挑",
+   "source": "shared/expression.json#12"
+  },
+  {
+   "id": "shared.expression.playful",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a playful look",
+   "zh": "俏皮神情",
+   "source": "shared/expression.json#13"
+  },
+  {
+   "id": "shared.expression.mischievous",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a mischievous grin",
+   "zh": "调皮的坏笑",
+   "source": "shared/expression.json#14"
+  },
+  {
+   "id": "shared.expression.surprised",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a surprised look",
+   "zh": "惊讶神情",
+   "source": "shared/expression.json#15"
+  },
+  {
+   "id": "shared.expression.slight_frown",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a slight frown",
+   "zh": "微微皱眉",
+   "source": "shared/expression.json#16"
+  },
+  {
+   "id": "shared.expression.downcast",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a downcast expression",
+   "zh": "低垂神情",
+   "source": "shared/expression.json#17"
+  },
+  {
+   "id": "shared.expression.wistful",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a wistful look",
+   "zh": "怅然神情",
+   "source": "shared/expression.json#18"
+  },
+  {
+   "id": "shared.expression.weary",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a weary expression",
+   "zh": "疲惫表情",
+   "source": "shared/expression.json#19"
+  },
+  {
+   "id": "shared.expression.brooding",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a brooding expression",
+   "zh": "阴郁沉郁表情",
+   "source": "shared/expression.json#20"
+  },
+  {
+   "id": "shared.expression.laughing",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "laughing",
+   "zh": "开怀大笑",
+   "source": "shared/expression.json#21"
+  },
+  {
+   "id": "shared.expression.joyful",
+   "group": "expression",
+   "subgroup": "shared",
+   "en": "a joyful, beaming smile",
+   "zh": "喜悦灿烂的笑",
+   "source": "shared/expression.json#22"
+  },
+  {
+   "id": "shared.eyebrows.thick",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "thick eyebrows",
+   "zh": "浓眉",
+   "source": "shared/eyebrows.json#0"
+  },
+  {
+   "id": "shared.eyebrows.thin",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "thin eyebrows",
+   "zh": "细眉",
+   "source": "shared/eyebrows.json#1"
+  },
+  {
+   "id": "shared.eyebrows.arched",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "arched eyebrows",
+   "zh": "弯眉",
+   "source": "shared/eyebrows.json#2"
+  },
+  {
+   "id": "shared.eyebrows.high_arched",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "high arched eyebrows",
+   "zh": "高挑拱眉",
+   "source": "shared/eyebrows.json#3"
+  },
+  {
+   "id": "shared.eyebrows.straight",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "straight brows",
+   "zh": "直眉",
+   "source": "shared/eyebrows.json#4"
+  },
+  {
+   "id": "shared.eyebrows.bushy",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "bushy eyebrows",
+   "zh": "浓密粗眉",
+   "source": "shared/eyebrows.json#5"
+  },
+  {
+   "id": "shared.eyebrows.sparse",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "sparse brows",
+   "zh": "稀疏眉",
+   "source": "shared/eyebrows.json#6"
+  },
+  {
+   "id": "shared.eyebrows.well_groomed",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "neatly groomed eyebrows",
+   "zh": "修剪整齐的眉",
+   "source": "shared/eyebrows.json#7"
+  },
+  {
+   "id": "shared.eyebrows.rounded",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "softly rounded brows",
+   "zh": "柔和圆弧眉",
+   "source": "shared/eyebrows.json#8"
+  },
+  {
+   "id": "shared.eyebrows.angular",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "sharply angled eyebrows",
+   "zh": "锐角挑眉",
+   "source": "shared/eyebrows.json#9"
+  },
+  {
+   "id": "shared.eyebrows.feathered",
+   "group": "eyebrows",
+   "subgroup": "shared",
+   "en": "feathered brows",
+   "zh": "羽毛感眉（根根分明）",
+   "source": "shared/eyebrows.json#10"
+  },
+  {
+   "id": "shared.eyes.brown",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "warm medium brown eyes",
+   "zh": "暖调中棕眼",
+   "source": "shared/eyes.json#0"
+  },
+  {
+   "id": "shared.eyes.dark_brown",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "deep dark brown eyes",
+   "zh": "深黑棕眼",
+   "source": "shared/eyes.json#1"
+  },
+  {
+   "id": "shared.eyes.light_brown",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "soft light brown eyes",
+   "zh": "柔和浅棕眼",
+   "source": "shared/eyes.json#2"
+  },
+  {
+   "id": "shared.eyes.near_black",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "near-black dark brown eyes",
+   "zh": "近黑深棕眼",
+   "source": "shared/eyes.json#3"
+  },
+  {
+   "id": "shared.eyes.hazel",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "hazel eyes",
+   "zh": "榛色眼",
+   "source": "shared/eyes.json#4"
+  },
+  {
+   "id": "shared.eyes.hazel_green",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "hazel eyes with a green tint",
+   "zh": "偏绿的榛色眼",
+   "source": "shared/eyes.json#5"
+  },
+  {
+   "id": "shared.eyes.hazel_brown",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "hazel eyes with a warm brown tint",
+   "zh": "偏暖棕的榛色眼",
+   "source": "shared/eyes.json#6"
+  },
+  {
+   "id": "shared.eyes.amber",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "warm amber-brown eyes",
+   "zh": "暖琥珀棕眼",
+   "source": "shared/eyes.json#7"
+  },
+  {
+   "id": "shared.eyes.blue",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "blue eyes",
+   "zh": "蓝眼",
+   "source": "shared/eyes.json#8"
+  },
+  {
+   "id": "shared.eyes.light_blue",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "soft light blue eyes",
+   "zh": "柔和浅蓝眼",
+   "source": "shared/eyes.json#9"
+  },
+  {
+   "id": "shared.eyes.dark_blue",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "deep dark blue eyes",
+   "zh": "深邃深蓝眼",
+   "source": "shared/eyes.json#10"
+  },
+  {
+   "id": "shared.eyes.ice_blue",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "pale ice-blue eyes",
+   "zh": "淡冰蓝眼",
+   "source": "shared/eyes.json#11"
+  },
+  {
+   "id": "shared.eyes.grey_blue",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "muted grey-blue eyes",
+   "zh": "低饱和灰蓝眼",
+   "source": "shared/eyes.json#12"
+  },
+  {
+   "id": "shared.eyes.steel_blue",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "cool steel-blue eyes",
+   "zh": "冷钢蓝眼",
+   "source": "shared/eyes.json#13"
+  },
+  {
+   "id": "shared.eyes.green",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "muted green eyes",
+   "zh": "低饱和绿眼",
+   "source": "shared/eyes.json#14"
+  },
+  {
+   "id": "shared.eyes.light_green",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "soft pale green eyes",
+   "zh": "柔和淡绿眼",
+   "source": "shared/eyes.json#15"
+  },
+  {
+   "id": "shared.eyes.dark_green",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "deep dark green eyes",
+   "zh": "深邃深绿眼",
+   "source": "shared/eyes.json#16"
+  },
+  {
+   "id": "shared.eyes.olive_green",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "muted olive-green eyes",
+   "zh": "低饱和橄榄绿眼",
+   "source": "shared/eyes.json#17"
+  },
+  {
+   "id": "shared.eyes.blue_green",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "soft blue-green eyes",
+   "zh": "柔和蓝绿眼",
+   "source": "shared/eyes.json#18"
+  },
+  {
+   "id": "shared.eyes.grey",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "grey eyes",
+   "zh": "灰眼",
+   "source": "shared/eyes.json#19"
+  },
+  {
+   "id": "shared.eyes.pale_grey",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "pale light grey eyes",
+   "zh": "淡浅灰眼",
+   "source": "shared/eyes.json#20"
+  },
+  {
+   "id": "shared.eyes.dark_grey",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "deep dark grey eyes",
+   "zh": "深邃深灰眼",
+   "source": "shared/eyes.json#21"
+  },
+  {
+   "id": "shared.eyes.grey_green",
+   "group": "eyes",
+   "subgroup": "shared",
+   "en": "muted grey-green eyes",
+   "zh": "低饱和灰绿眼",
+   "source": "shared/eyes.json#22"
+  },
+  {
+   "id": "shared.eye_shape.almond",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "almond",
+   "zh": "杏眼",
+   "source": "shared/eye_shape.json#0"
+  },
+  {
+   "id": "shared.eye_shape.round",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "round",
+   "zh": "圆",
+   "source": "shared/eye_shape.json#1"
+  },
+  {
+   "id": "shared.eye_shape.hooded",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "hooded",
+   "zh": "上睑遮盖型",
+   "source": "shared/eye_shape.json#2"
+  },
+  {
+   "id": "shared.eye_shape.monolid",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "monolid",
+   "zh": "单眼皮",
+   "source": "shared/eye_shape.json#3"
+  },
+  {
+   "id": "shared.eye_shape.deep_set",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "deep-set",
+   "zh": "深眼窝",
+   "source": "shared/eye_shape.json#4"
+  },
+  {
+   "id": "shared.eye_shape.wide_set",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "wide-set",
+   "zh": "间距较宽",
+   "source": "shared/eye_shape.json#5"
+  },
+  {
+   "id": "shared.eye_shape.close_set",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "close-set",
+   "zh": "间距较窄",
+   "source": "shared/eye_shape.json#6"
+  },
+  {
+   "id": "shared.eye_shape.upturned",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "upturned",
+   "zh": "上扬眼",
+   "source": "shared/eye_shape.json#7"
+  },
+  {
+   "id": "shared.eye_shape.downturned",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "downturned",
+   "zh": "下垂眼",
+   "source": "shared/eye_shape.json#8"
+  },
+  {
+   "id": "shared.eye_shape.narrow",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "narrow",
+   "zh": "细长眼",
+   "source": "shared/eye_shape.json#9"
+  },
+  {
+   "id": "shared.eye_shape.large",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "large",
+   "zh": "偏大",
+   "source": "shared/eye_shape.json#10"
+  },
+  {
+   "id": "shared.eye_shape.prominent",
+   "group": "eye_shape",
+   "subgroup": "shared",
+   "en": "prominent",
+   "zh": "眼球略凸",
+   "source": "shared/eye_shape.json#11"
+  },
+  {
+   "id": "shared.face_feature.a_faint_dusting_of_freckles_across_the_nose",
+   "group": "face_feature",
+   "subgroup": "shared",
+   "en": "a faint dusting of freckles across the nose",
+   "zh": "鼻梁上淡淡的雀斑",
+   "source": "shared/face_feature.json#0"
+  },
+  {
+   "id": "shared.face_feature.a_thin_scar_through_one_eyebrow",
+   "group": "face_feature",
+   "subgroup": "shared",
+   "en": "a thin scar through one eyebrow",
+   "zh": "一侧眉毛上一道细疤",
+   "source": "shared/face_feature.json#1"
+  },
+  {
+   "id": "shared.face_feature.dimples_in_both_cheeks",
+   "group": "face_feature",
+   "subgroup": "shared",
+   "en": "dimples in both cheeks",
+   "zh": "双颊酒窝",
+   "source": "shared/face_feature.json#2"
+  },
+  {
+   "id": "shared.face_feature.unusually_high_cheekbones",
+   "group": "face_feature",
+   "subgroup": "shared",
+   "en": "unusually high cheekbones",
+   "zh": "异常高的颧骨",
+   "source": "shared/face_feature.json#3"
+  },
+  {
+   "id": "shared.face_feature.sun_darkened_laugh_lines_at_the_corners_of_the_e",
+   "group": "face_feature",
+   "subgroup": "shared",
+   "en": "sun-darkened laugh lines at the corners of the eyes",
+   "zh": "眼角被晒深的笑纹",
+   "source": "shared/face_feature.json#5"
+  },
+  {
+   "id": "shared.face_feature.a_small_gap_between_the_front_teeth",
+   "group": "face_feature",
+   "subgroup": "shared",
+   "en": "a small gap between the front teeth",
+   "zh": "门牙间的小缝",
+   "source": "shared/face_feature.json#6"
+  },
+  {
+   "id": "shared.face_feature.small_neat_ears",
+   "group": "face_feature",
+   "subgroup": "shared",
+   "en": "small, neat ears",
+   "zh": "小而整齐的耳朵",
+   "source": "shared/face_feature.json#8"
+  },
+  {
+   "id": "shared.face_feature.a_long_neck",
+   "group": "face_feature",
+   "subgroup": "shared",
+   "en": "a long neck",
+   "zh": "长颈",
+   "source": "shared/face_feature.json#9"
+  },
+  {
+   "id": "shared.face_feature.a_birthmark_at_the_jaw",
+   "group": "face_feature",
+   "subgroup": "shared",
+   "en": "a birthmark at the jaw",
+   "zh": "下颌的胎记",
+   "source": "shared/face_feature.json#10"
+  },
+  {
+   "id": "shared.nationality.american",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "American",
+   "zh": "美国",
+   "source": "shared/nationality.json#0"
+  },
+  {
+   "id": "shared.nationality.japanese",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Japanese",
+   "zh": "日本",
+   "source": "shared/nationality.json#1"
+  },
+  {
+   "id": "shared.nationality.nigerian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Nigerian",
+   "zh": "尼日利亚",
+   "source": "shared/nationality.json#2"
+  },
+  {
+   "id": "shared.nationality.brazilian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Brazilian",
+   "zh": "巴西",
+   "source": "shared/nationality.json#3"
+  },
+  {
+   "id": "shared.nationality.swedish",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Swedish",
+   "zh": "瑞典",
+   "source": "shared/nationality.json#4"
+  },
+  {
+   "id": "shared.nationality.indian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Indian",
+   "zh": "印度",
+   "source": "shared/nationality.json#5"
+  },
+  {
+   "id": "shared.nationality.mexican",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Mexican",
+   "zh": "墨西哥",
+   "source": "shared/nationality.json#6"
+  },
+  {
+   "id": "shared.nationality.ethiopian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Ethiopian",
+   "zh": "埃塞俄比亚",
+   "source": "shared/nationality.json#7"
+  },
+  {
+   "id": "shared.nationality.russian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Russian",
+   "zh": "俄罗斯",
+   "source": "shared/nationality.json#8"
+  },
+  {
+   "id": "shared.nationality.egyptian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Egyptian",
+   "zh": "埃及",
+   "source": "shared/nationality.json#9"
+  },
+  {
+   "id": "shared.nationality.korean",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Korean",
+   "zh": "韩国",
+   "source": "shared/nationality.json#10"
+  },
+  {
+   "id": "shared.nationality.jamaican",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Jamaican",
+   "zh": "牙买加",
+   "source": "shared/nationality.json#11"
+  },
+  {
+   "id": "shared.nationality.french",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "French",
+   "zh": "法国",
+   "source": "shared/nationality.json#12"
+  },
+  {
+   "id": "shared.nationality.moroccan",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Moroccan",
+   "zh": "摩洛哥",
+   "source": "shared/nationality.json#13"
+  },
+  {
+   "id": "shared.nationality.chinese",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Chinese",
+   "zh": "中国",
+   "source": "shared/nationality.json#14"
+  },
+  {
+   "id": "shared.nationality.colombian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Colombian",
+   "zh": "哥伦比亚",
+   "source": "shared/nationality.json#15"
+  },
+  {
+   "id": "shared.nationality.turkish",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Turkish",
+   "zh": "土耳其",
+   "source": "shared/nationality.json#16"
+  },
+  {
+   "id": "shared.nationality.australian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Australian",
+   "zh": "澳大利亚",
+   "source": "shared/nationality.json#17"
+  },
+  {
+   "id": "shared.nationality.ghanaian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Ghanaian",
+   "zh": "加纳",
+   "source": "shared/nationality.json#18"
+  },
+  {
+   "id": "shared.nationality.italian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Italian",
+   "zh": "意大利",
+   "source": "shared/nationality.json#19"
+  },
+  {
+   "id": "shared.nationality.pakistani",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Pakistani",
+   "zh": "巴基斯坦",
+   "source": "shared/nationality.json#20"
+  },
+  {
+   "id": "shared.nationality.filipino",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Filipino",
+   "zh": "菲律宾",
+   "source": "shared/nationality.json#21"
+  },
+  {
+   "id": "shared.nationality.peruvian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Peruvian",
+   "zh": "秘鲁",
+   "source": "shared/nationality.json#22"
+  },
+  {
+   "id": "shared.nationality.kenyan",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Kenyan",
+   "zh": "肯尼亚",
+   "source": "shared/nationality.json#23"
+  },
+  {
+   "id": "shared.nationality.german",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "German",
+   "zh": "德国",
+   "source": "shared/nationality.json#24"
+  },
+  {
+   "id": "shared.nationality.algerian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Algerian",
+   "zh": "阿尔及利亚",
+   "source": "shared/nationality.json#25"
+  },
+  {
+   "id": "shared.nationality.iranian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Iranian",
+   "zh": "伊朗",
+   "source": "shared/nationality.json#26"
+  },
+  {
+   "id": "shared.nationality.vietnamese",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Vietnamese",
+   "zh": "越南",
+   "source": "shared/nationality.json#27"
+  },
+  {
+   "id": "shared.nationality.argentinian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Argentinian",
+   "zh": "阿根廷",
+   "source": "shared/nationality.json#28"
+  },
+  {
+   "id": "shared.nationality.south_african",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "South African",
+   "zh": "南非",
+   "source": "shared/nationality.json#29"
+  },
+  {
+   "id": "shared.nationality.greek",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Greek",
+   "zh": "希腊",
+   "source": "shared/nationality.json#30"
+  },
+  {
+   "id": "shared.nationality.british",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "British",
+   "zh": "英国",
+   "source": "shared/nationality.json#31"
+  },
+  {
+   "id": "shared.nationality.spanish",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Spanish",
+   "zh": "西班牙",
+   "source": "shared/nationality.json#32"
+  },
+  {
+   "id": "shared.nationality.canadian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Canadian",
+   "zh": "加拿大",
+   "source": "shared/nationality.json#33"
+  },
+  {
+   "id": "shared.nationality.dutch",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Dutch",
+   "zh": "荷兰",
+   "source": "shared/nationality.json#34"
+  },
+  {
+   "id": "shared.nationality.polish",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Polish",
+   "zh": "波兰",
+   "source": "shared/nationality.json#35"
+  },
+  {
+   "id": "shared.nationality.thai",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Thai",
+   "zh": "泰国",
+   "source": "shared/nationality.json#36"
+  },
+  {
+   "id": "shared.nationality.bangladeshi",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Bangladeshi",
+   "zh": "孟加拉国",
+   "source": "shared/nationality.json#37"
+  },
+  {
+   "id": "shared.nationality.ugandan",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Ugandan",
+   "zh": "乌干达",
+   "source": "shared/nationality.json#38"
+  },
+  {
+   "id": "shared.nationality.sudanese",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Sudanese",
+   "zh": "苏丹",
+   "source": "shared/nationality.json#39"
+  },
+  {
+   "id": "shared.nationality.indonesian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Indonesian",
+   "zh": "印度尼西亚",
+   "source": "shared/nationality.json#40"
+  },
+  {
+   "id": "shared.nationality.malaysian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Malaysian",
+   "zh": "马来西亚",
+   "source": "shared/nationality.json#41"
+  },
+  {
+   "id": "shared.nationality.cambodian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Cambodian",
+   "zh": "柬埔寨",
+   "source": "shared/nationality.json#42"
+  },
+  {
+   "id": "shared.nationality.nepali",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Nepali",
+   "zh": "尼泊尔",
+   "source": "shared/nationality.json#43"
+  },
+  {
+   "id": "shared.nationality.sri_lankan",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Sri Lankan",
+   "zh": "斯里兰卡",
+   "source": "shared/nationality.json#44"
+  },
+  {
+   "id": "shared.nationality.mongolian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Mongolian",
+   "zh": "蒙古",
+   "source": "shared/nationality.json#45"
+  },
+  {
+   "id": "shared.nationality.afghan",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Afghan",
+   "zh": "阿富汗",
+   "source": "shared/nationality.json#46"
+  },
+  {
+   "id": "shared.nationality.iraqi",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Iraqi",
+   "zh": "伊拉克",
+   "source": "shared/nationality.json#47"
+  },
+  {
+   "id": "shared.nationality.lebanese",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Lebanese",
+   "zh": "黎巴嫩",
+   "source": "shared/nationality.json#48"
+  },
+  {
+   "id": "shared.nationality.israeli",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Israeli",
+   "zh": "以色列",
+   "source": "shared/nationality.json#49"
+  },
+  {
+   "id": "shared.nationality.saudi",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Saudi Arabian",
+   "zh": "沙特阿拉伯",
+   "source": "shared/nationality.json#50"
+  },
+  {
+   "id": "shared.nationality.emirati",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Emirati",
+   "zh": "阿联酋",
+   "source": "shared/nationality.json#51"
+  },
+  {
+   "id": "shared.nationality.ukrainian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Ukrainian",
+   "zh": "乌克兰",
+   "source": "shared/nationality.json#52"
+  },
+  {
+   "id": "shared.nationality.portuguese",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Portuguese",
+   "zh": "葡萄牙",
+   "source": "shared/nationality.json#53"
+  },
+  {
+   "id": "shared.nationality.irish",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Irish",
+   "zh": "爱尔兰",
+   "source": "shared/nationality.json#54"
+  },
+  {
+   "id": "shared.nationality.norwegian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Norwegian",
+   "zh": "挪威",
+   "source": "shared/nationality.json#55"
+  },
+  {
+   "id": "shared.nationality.finnish",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Finnish",
+   "zh": "芬兰",
+   "source": "shared/nationality.json#56"
+  },
+  {
+   "id": "shared.nationality.somali",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Somali",
+   "zh": "索马里",
+   "source": "shared/nationality.json#57"
+  },
+  {
+   "id": "shared.nationality.congolese",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Congolese",
+   "zh": "刚果",
+   "source": "shared/nationality.json#58"
+  },
+  {
+   "id": "shared.nationality.tanzanian",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Tanzanian",
+   "zh": "坦桑尼亚",
+   "source": "shared/nationality.json#59"
+  },
+  {
+   "id": "shared.nationality.cuban",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Cuban",
+   "zh": "古巴",
+   "source": "shared/nationality.json#60"
+  },
+  {
+   "id": "shared.nationality.venezuelan",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Venezuelan",
+   "zh": "委内瑞拉",
+   "source": "shared/nationality.json#61"
+  },
+  {
+   "id": "shared.nationality.chilean",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Chilean",
+   "zh": "智利",
+   "source": "shared/nationality.json#62"
+  },
+  {
+   "id": "shared.nationality.m_ori",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Māori",
+   "zh": "毛利人",
+   "source": "shared/nationality.json#63"
+  },
+  {
+   "id": "shared.nationality.samoan",
+   "group": "nationality",
+   "subgroup": "shared",
+   "en": "Samoan",
+   "zh": "萨摩亚人",
+   "source": "shared/nationality.json#64"
+  },
+  {
+   "id": "shared.skin_texture.smooth",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "smooth skin",
+   "zh": "光滑肌肤",
+   "source": "shared/skin_texture.json#0"
+  },
+  {
+   "id": "shared.skin_texture.clear",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "clear skin",
+   "zh": "干净清透的肌肤",
+   "source": "shared/skin_texture.json#1"
+  },
+  {
+   "id": "shared.skin_texture.oily",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "an oily sheen",
+   "zh": "泛油光",
+   "source": "shared/skin_texture.json#2"
+  },
+  {
+   "id": "shared.skin_texture.large_pores",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "visibly large pores",
+   "zh": "毛孔明显粗大",
+   "source": "shared/skin_texture.json#3"
+  },
+  {
+   "id": "shared.skin_texture.beauty_spots",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "scattered beauty spots",
+   "zh": "零星美人痣",
+   "source": "shared/skin_texture.json#4"
+  },
+  {
+   "id": "shared.skin_texture.moles",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "a few small moles",
+   "zh": "几颗小痣",
+   "source": "shared/skin_texture.json#5"
+  },
+  {
+   "id": "shared.skin_texture.blemished",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "blemished skin",
+   "zh": "有瑕疵的皮肤",
+   "source": "shared/skin_texture.json#6"
+  },
+  {
+   "id": "shared.skin_texture.acne_scars",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "faint acne scarring",
+   "zh": "淡淡的痘疤",
+   "source": "shared/skin_texture.json#7"
+  },
+  {
+   "id": "shared.skin_texture.rosacea",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "a rosacea flush across the cheeks",
+   "zh": "双颊泛红（玫瑰痤疮感）",
+   "source": "shared/skin_texture.json#8"
+  },
+  {
+   "id": "shared.skin_texture.vitiligo",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "patches of vitiligo",
+   "zh": "白斑（白癜风）",
+   "source": "shared/skin_texture.json#9"
+  },
+  {
+   "id": "shared.skin_texture.ruddy",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "redness across the cheeks",
+   "zh": "双颊泛红",
+   "source": "shared/skin_texture.json#10"
+  },
+  {
+   "id": "shared.skin_texture.fine_lines",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "fine lines",
+   "zh": "细纹",
+   "source": "shared/skin_texture.json#11"
+  },
+  {
+   "id": "shared.skin_texture.wrinkled",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "wrinkled skin",
+   "zh": "皱纹明显的皮肤",
+   "source": "shared/skin_texture.json#12"
+  },
+  {
+   "id": "shared.skin_texture.sun_spotted",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "sun-spotted skin",
+   "zh": "日晒斑点的皮肤",
+   "source": "shared/skin_texture.json#13"
+  },
+  {
+   "id": "shared.skin_texture.weathered",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "weathered skin",
+   "zh": "风霜感的皮肤",
+   "source": "shared/skin_texture.json#14"
+  },
+  {
+   "id": "shared.skin_texture.leathery",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "leathery, sun-aged skin",
+   "zh": "皮革般日晒老化的皮肤",
+   "source": "shared/skin_texture.json#15"
+  },
+  {
+   "id": "shared.skin_texture.visible_pores",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "natural visible pores",
+   "zh": "自然可见的毛孔",
+   "source": "shared/skin_texture.json#16"
+  },
+  {
+   "id": "shared.skin_texture.under_eye_lines",
+   "group": "skin_texture",
+   "subgroup": "shared",
+   "en": "fine lines under the eyes",
+   "zh": "眼下细纹",
+   "source": "shared/skin_texture.json#17"
+  },
+  {
+   "id": "negative_anatomy.extra_limbs",
+   "group": "negative_anatomy",
+   "subgroup": "shared",
+   "en": "extra limbs",
+   "zh": "多余肢体",
+   "source": "builtin#0"
+  },
+  {
+   "id": "negative_anatomy.three_legs",
+   "group": "negative_anatomy",
+   "subgroup": "shared",
+   "en": "three legs",
+   "zh": "三条腿",
+   "source": "builtin#1"
+  },
+  {
+   "id": "negative_anatomy.fused_bodies",
+   "group": "negative_anatomy",
+   "subgroup": "shared",
+   "en": "fused bodies",
+   "zh": "身体融合",
+   "source": "builtin#2"
+  },
+  {
+   "id": "negative_anatomy.extra_fingers",
+   "group": "negative_anatomy",
+   "subgroup": "shared",
+   "en": "extra fingers",
+   "zh": "多余手指",
+   "source": "builtin#3"
+  },
+  {
+   "id": "negative_anatomy.malformed_hands",
+   "group": "negative_anatomy",
+   "subgroup": "shared",
+   "en": "malformed hands",
+   "zh": "畸形手",
+   "source": "builtin#4"
+  },
+  {
+   "id": "negative_quality.plastic_skin",
+   "group": "negative_quality",
+   "subgroup": "shared",
+   "en": "plastic skin",
+   "zh": "塑料皮肤",
+   "source": "builtin#6"
+  },
+  {
+   "id": "negative_quality.over_smoothed",
+   "group": "negative_quality",
+   "subgroup": "shared",
+   "en": "over-smoothed",
+   "zh": "磨皮过度",
+   "source": "builtin#7"
+  },
+  {
+   "id": "negative_quality.cartoon",
+   "group": "negative_quality",
+   "subgroup": "shared",
+   "en": "cartoon",
+   "zh": "卡通",
+   "source": "builtin#8"
+  },
+  {
+   "id": "negative_quality.illustration",
+   "group": "negative_quality",
+   "subgroup": "shared",
+   "en": "illustration",
+   "zh": "插画",
+   "source": "builtin#9"
+  },
+  {
+   "id": "negative_quality.watermark",
+   "group": "negative_quality",
+   "subgroup": "shared",
+   "en": "watermark",
+   "zh": "水印",
+   "source": "builtin#10"
+  },
+  {
+   "id": "negative_quality.text",
+   "group": "negative_quality",
+   "subgroup": "shared",
+   "en": "text",
+   "zh": "文字",
+   "source": "builtin#11"
+  },
+  {
+   "id": "negative_quality.logo",
+   "group": "negative_quality",
+   "subgroup": "shared",
+   "en": "logo",
+   "zh": "标志",
+   "source": "builtin#12"
+  },
+  {
+   "id": "quality_resolution.ultra_high_resolution",
+   "group": "quality_resolution",
+   "subgroup": "shared",
+   "en": "ultra high resolution",
+   "zh": "超高分辨率",
+   "source": "quality#0"
+  },
+  {
+   "id": "quality_resolution.8k_uhd",
+   "group": "quality_resolution",
+   "subgroup": "shared",
+   "en": "8K UHD",
+   "zh": "8K 超高清",
+   "source": "quality#1"
+  },
+  {
+   "id": "quality_resolution.highly_detailed",
+   "group": "quality_resolution",
+   "subgroup": "shared",
+   "en": "highly detailed",
+   "zh": "细节极其丰富",
+   "source": "quality#2"
+  },
+  {
+   "id": "quality_resolution.intricate_detail",
+   "group": "quality_resolution",
+   "subgroup": "shared",
+   "en": "intricate detail",
+   "zh": "繁复精细的细节",
+   "source": "quality#3"
+  },
+  {
+   "id": "quality_resolution.sharp_focus_across_the_frame",
+   "group": "quality_resolution",
+   "subgroup": "shared",
+   "en": "sharp focus across the frame",
+   "zh": "全画面锐利对焦",
+   "source": "quality#4"
+  },
+  {
+   "id": "quality_sharpness.visible_skin_pores",
+   "group": "quality_sharpness",
+   "subgroup": "shared",
+   "en": "visible skin pores",
+   "zh": "可见的皮肤毛孔",
+   "source": "quality#5"
+  },
+  {
+   "id": "quality_sharpness.individual_strands_of_hair",
+   "group": "quality_sharpness",
+   "subgroup": "shared",
+   "en": "individual strands of hair",
+   "zh": "根根分明的发丝",
+   "source": "quality#6"
+  },
+  {
+   "id": "quality_sharpness.visible_fabric_weave",
+   "group": "quality_sharpness",
+   "subgroup": "shared",
+   "en": "visible fabric weave",
+   "zh": "可见的织物经纬",
+   "source": "quality#7"
+  },
+  {
+   "id": "quality_sharpness.fine_skin_texture_with_subtle_imperfections",
+   "group": "quality_sharpness",
+   "subgroup": "shared",
+   "en": "fine skin texture with subtle imperfections",
+   "zh": "带细微瑕疵的细腻皮肤",
+   "source": "quality#8"
+  },
+  {
+   "id": "quality_sharpness.crisp_micro_contrast",
+   "group": "quality_sharpness",
+   "subgroup": "shared",
+   "en": "crisp micro-contrast",
+   "zh": "清晰的微对比",
+   "source": "quality#9"
+  },
+  {
+   "id": "quality_sharpness.tack_sharp_detail",
+   "group": "quality_sharpness",
+   "subgroup": "shared",
+   "en": "tack-sharp detail",
+   "zh": "极致锐利的细节",
+   "source": "quality#10"
+  },
+  {
+   "id": "quality_sharpness.fabric_creases_and_folds",
+   "group": "quality_sharpness",
+   "subgroup": "shared",
+   "en": "fabric creases and folds",
+   "zh": "布料的褶皱与折痕",
+   "source": "quality#11"
+  },
+  {
+   "id": "quality_camera.shot_on_85mm_f_1_8",
+   "group": "quality_camera",
+   "subgroup": "shared",
+   "en": "shot on 85mm f/1.8",
+   "zh": "85mm f/1.8 拍摄",
+   "source": "quality#12"
+  },
+  {
+   "id": "quality_camera.shot_on_50mm_f_2_0",
+   "group": "quality_camera",
+   "subgroup": "shared",
+   "en": "shot on 50mm f/2.0",
+   "zh": "50mm f/2.0 拍摄",
+   "source": "quality#13"
+  },
+  {
+   "id": "quality_camera.shot_on_35mm_f_2_8",
+   "group": "quality_camera",
+   "subgroup": "shared",
+   "en": "shot on 35mm f/2.8",
+   "zh": "35mm f/2.8 拍摄",
+   "source": "quality#14"
+  },
+  {
+   "id": "quality_camera.shallow_depth_of_field",
+   "group": "quality_camera",
+   "subgroup": "shared",
+   "en": "shallow depth of field",
+   "zh": "浅景深",
+   "source": "quality#15"
+  },
+  {
+   "id": "quality_camera.natural_lens_falloff",
+   "group": "quality_camera",
+   "subgroup": "shared",
+   "en": "natural lens falloff",
+   "zh": "自然的镜头边缘衰减",
+   "source": "quality#16"
+  },
+  {
+   "id": "quality_camera.subtle_chromatic_aberration",
+   "group": "quality_camera",
+   "subgroup": "shared",
+   "en": "subtle chromatic aberration",
+   "zh": "轻微的色散",
+   "source": "quality#17"
+  },
+  {
+   "id": "quality_camera.fine_film_grain",
+   "group": "quality_camera",
+   "subgroup": "shared",
+   "en": "fine film grain",
+   "zh": "细腻的胶片颗粒",
+   "source": "quality#18"
+  },
+  {
+   "id": "quality_camera.no_visible_digital_noise",
+   "group": "quality_camera",
+   "subgroup": "shared",
+   "en": "no visible digital noise",
+   "zh": "无可见数字噪点",
+   "source": "quality#19"
+  },
+  {
+   "id": "quality_medium.raw_photo",
+   "group": "quality_medium",
+   "subgroup": "shared",
+   "en": "raw photo",
+   "zh": "原片",
+   "source": "quality#20"
+  },
+  {
+   "id": "quality_medium.unretouched",
+   "group": "quality_medium",
+   "subgroup": "shared",
+   "en": "unretouched",
+   "zh": "未经修图",
+   "source": "quality#21"
+  },
+  {
+   "id": "quality_medium.no_color_grading",
+   "group": "quality_medium",
+   "subgroup": "shared",
+   "en": "no color grading",
+   "zh": "未经调色",
+   "source": "quality#22"
+  },
+  {
+   "id": "quality_medium.documentary_photography",
+   "group": "quality_medium",
+   "subgroup": "shared",
+   "en": "documentary photography",
+   "zh": "纪实摄影",
+   "source": "quality#23"
+  },
+  {
+   "id": "quality_medium.award_winning_photography",
+   "group": "quality_medium",
+   "subgroup": "shared",
+   "en": "award-winning photography",
+   "zh": "获奖级摄影",
+   "source": "quality#24"
+  },
+  {
+   "id": "quality_medium.editorial_quality",
+   "group": "quality_medium",
+   "subgroup": "shared",
+   "en": "editorial quality",
+   "zh": "杂志级质感",
+   "source": "quality#25"
+  },
+  {
+   "id": "local_neg_hand-324",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "claw hand",
+   "zh": "爪形手",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L65（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-325",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "toeless glove hands",
+   "zh": "无趾手套手",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L65（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-326",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "hand merging into skin",
+   "zh": "手融进皮肤",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L65（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-327",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "wrist bent backwards",
+   "zh": "腕部反折",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L65（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-328",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "thumbs on both sides",
+   "zh": "拇指双侧化",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L66（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-329",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "knuckle-less fingers",
+   "zh": "无指节手指",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L66（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-330",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "finger count mismatch",
+   "zh": "双手指数不一致",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L66（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-331",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "palm facing both ways",
+   "zh": "掌面同时朝两向",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L66（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-332",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "extra fingers",
+   "zh": "多指",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L67（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-333",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "fused fingers",
+   "zh": "指头融合",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L67（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-334",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "six fingers",
+   "zh": "六指",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L67（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-335",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "mutated hands",
+   "zh": "畸形手",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L67（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-336",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "missing thumb",
+   "zh": "缺拇指",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L67（1.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-337",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "five fingers, visible knuckles, natural nail highlights",
+   "zh": "手部重绘的正向句",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L72（1.5 工程修法）",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-338",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "five fingers, three phalanges each",
+   "zh": "五指各三节",
+   "source": "vocab-local",
+   "src": "分类框架-1119.md#L294（4. 四级：崩点（按发生频率排序））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-341",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "extra hands, hands not connected to a body, identical faces",
+   "zh": "群像追加负面",
+   "source": "vocab-local",
+   "src": "PROMPT卡-1119.md#L147（5. 通用负面词块（整段复制））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-342",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "fused hands with object",
+   "zh": "手与道具融合",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L198（10.8 新增负面词（短剧类））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-343",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "palm smeared into a flesh strip when the arm is raised",
+   "zh": "举臂手掌糊成肉条",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-344",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "fingers merged into a single mass over the mouth",
+   "zh": "捂嘴手指并成一团",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-345",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "fingers dissolving into a dark band edge",
+   "zh": "手指融进黑条边缘",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-346",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "arms ending without hands from behind",
+   "zh": "背身双臂末端无掌",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-348",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "a raised hand smeared into a flesh ball",
+   "zh": "抬起的手糊成肉球",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-349",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "fingers sinking into a cheek",
+   "zh": "手指陷进对方脸颊",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-352",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "fingers missing joints, smeared into a strip",
+   "zh": "手指缺节糊成肉条",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-354",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "only four fingers left, splayed outward",
+   "zh": "手只余四指外翻",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-355",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "only three fingers left on the leg",
+   "zh": "按腿手指只剩三条",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-356",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "interlocked wrists smeared into a flesh knot",
+   "zh": "交握手腕糊成肉结",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-357",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "overlapping palms with smeared edges",
+   "zh": "交叠手掌边缘糊化",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-358",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "five fingers in the wrong order on the palm",
+   "zh": "手掌五指错序排列",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_hand-359",
+   "group": "local_neg_hand",
+   "subgroup": "",
+   "en": "two hands fused at the edge",
+   "zh": "两只手边缘融合",
+   "source": "vocab-local",
+   "src": "反向\\手部",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-451",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "plastic skin",
+   "zh": "塑料皮肤",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-452",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "airbrushed",
+   "zh": "过度磨皮",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-453",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "lowres",
+   "zh": "低分辨率",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-454",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "blurry",
+   "zh": "模糊",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-455",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "watermark",
+   "zh": "水印",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-456",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "text",
+   "zh": "文字",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L21（2. 身材四层（缺一层就假））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-457",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "jpeg artifacts",
+   "zh": "JPEG 压缩块",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-458",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "studio lighting, harsh flash, HDR, over-saturation, perfect focus",
+   "zh": "去影棚味的风格类负面",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L113（6. 负面词（直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-459",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "mirrored watermark, text artifacts, gibberish text",
+   "zh": "短剧类文字负面",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L197（10.8 新增负面词（短剧类））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-462",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "extra person in background",
+   "zh": "背景多出的人",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L199（10.8 新增负面词（短剧类））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-463",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "circular blush patch",
+   "zh": "圆斑红晕",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L200（10.8 新增负面词（短剧类））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-464",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "plastic sheen",
+   "zh": "塑料高光",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L200（10.8 新增负面词（短剧类））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-465",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "blown highlights",
+   "zh": "高光过曝",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L200（10.8 新增负面词（短剧类））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-466",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "visible pores, sharpened texture, dewy, glossy plastic skin, airbrushed, HDR",
+   "zh": "四条共用的质感负面",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L431（14.7 现成全套 prompt ×4）",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-467",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "merged bodies",
+   "zh": "躯干融合",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L432（14.7 现成全套 prompt ×4）",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-471",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "burned-in watermark, TG channel label in the top left, white rounded tag with bold text",
+   "zh": "烧录水印负面串",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L368（14.6 水印/UI 负面串）",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-472",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "IPPA badge with a serial number in the top right, white outlined slogan text mid right",
+   "zh": "角标与描边字负面",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L369（14.6 水印/UI 负面串）",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-473",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "bottom subtitle bar, chinese subtitle text, letterboxed info strip with a product code",
+   "zh": "字幕条负面",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L371（14.6 水印/UI 负面串）",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-474",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "picture-in-picture inset window, small inset in the corner, player controls, pause icon",
+   "zh": "画中画与播放器控件负面",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L372（14.6 水印/UI 负面串）",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-475",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "progress bar, timecode, like and repost counters, side handle icons, split-screen divider",
+   "zh": "UI 元素负面",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L373（14.6 水印/UI 负面串）",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-477",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "clean frame, no burned-in text, no overlay UI, native 16:9 frame, no status bar",
+   "zh": "清洁版正向句",
+   "source": "vocab-local",
+   "src": "PROMPT速查.md#L380（14.6 水印/UI 负面串）",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-478",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "waxy skin",
+   "zh": "蜡像皮肤",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L331（7.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-479",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "silicone sheen",
+   "zh": "硅胶油光",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L331（7.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-480",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "poreless uniform skin",
+   "zh": "零毛孔均质皮肤",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L331（7.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-481",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "doll-like joints",
+   "zh": "娃娃关节",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L331（7.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-482",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "specular blowout",
+   "zh": "高光爆点",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L332（7.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-483",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "over-smoothed face",
+   "zh": "过度磨皮的脸",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L332（7.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-484",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "soap-opera effect",
+   "zh": "肥皂剧磨皮感",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L311（7.1 症状清单（7 条））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-485",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "fabric texture bleeding onto skin",
+   "zh": "布料纹理渗到皮肤",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L332（7.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-486",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "cloth clipping through skin",
+   "zh": "布料穿皮肤",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L374（8.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-487",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "hair through shoulder",
+   "zh": "头发穿肩",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L374（8.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-489",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "limb through fabric",
+   "zh": "肢体穿布",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L374（8.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-491",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "sheet cutting through leg",
+   "zh": "床单穿腿",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L375（8.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-492",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "object floating above surface",
+   "zh": "物体悬空",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L375（8.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-493",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "sharpened cutout edge",
+   "zh": "锐化的抠图边",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L376（8.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-494",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "two people sharing one arm",
+   "zh": "两人共用一条手臂",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L246（5.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-495",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "ambiguous limb ownership",
+   "zh": "肢体归属不清",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L246（5.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-496",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "merged torsos",
+   "zh": "躯干融合（多人）",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L246（5.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-497",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "cloned face on two bodies",
+   "zh": "两张脸克隆",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L247（5.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-498",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "arm entering from nowhere",
+   "zh": "凭空出现的手臂",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L247（5.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-499",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "three legs on two people",
+   "zh": "两人三条腿",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L247（5.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-500",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "interlocked bodies",
+   "zh": "身体交错粘连",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L247（5.4 负面词（英文，逗号分隔，直接抄））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-509",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "temporal flicker, limb jitter, identity swap, face morph, texture crawl",
+   "zh": "视频崩点负面（前半）",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L510（11. 负面词总表（直接粘贴））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-510",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "background warping, snap-zoom distortion, cloth ghost trail",
+   "zh": "视频崩点负面（后半）",
+   "source": "vocab-local",
+   "src": "负面素材-崩点分类.md#L511（11. 负面词总表（直接粘贴））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-515",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "mirror showing a different pose, mismatched reflections, three figures, extra reflection, phone floating, wrong handedness in reflection",
+   "zh": "镜面专属负面",
+   "source": "vocab-local",
+   "src": "PROMPT卡-1119.md#L185（7.3 双人镜面（镜中全身 + 前景实人））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-516",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "bright red blood, arterial spray, blood pooling like paint, glossy candy red, wounds, gore, blood on face",
+   "zh": "血专属负面",
+   "source": "vocab-local",
+   "src": "PROMPT卡-1119.md#L196（7.4 血（经期/破处叙事，只在纹理里））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-517",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "bruise, purple contusion",
+   "zh": "防止红痕被画成淤青",
+   "source": "vocab-local",
+   "src": "PROMPT卡-1119.md#L201（7.4 血（经期/破处叙事，只在纹理里））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-519",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "soft bloom halation, silhouette merging into backdrop",
+   "zh": "白棚边缘融进背景",
+   "source": "vocab-local",
+   "src": "PROMPT卡-1119.md#L211（7.5 白棚 × 液体（高调无影 + 湿痕））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-524",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "color spill on floor",
+   "zh": "颜色溢到地面",
+   "source": "vocab-local",
+   "src": "PROMPT卡-1119.md#L41（卡 4 · 人设布景（房间即人设，竖屏半身到全身））",
+   "kind": "doc",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-525",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "skin smeared into a wax surface",
+   "zh": "皮肤光泽糊成蜡面",
+   "source": "vocab-local",
+   "src": "反向\\材质",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-526",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "skin waxed with over-bright reflections",
+   "zh": "皮肤蜡化反光过亮",
+   "source": "vocab-local",
+   "src": "反向\\材质",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-527",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "skin glossy like plastic",
+   "zh": "皮肤油亮成塑料",
+   "source": "vocab-local",
+   "src": "反向\\材质",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-528",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "skin highlight turning into a plastic film",
+   "zh": "皮肤高光成塑料膜",
+   "source": "vocab-local",
+   "src": "反向\\材质",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-529",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "thigh skin with plastic-like reflection",
+   "zh": "大腿皮肤塑料反光",
+   "source": "vocab-local",
+   "src": "反向\\材质",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-530",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "skin texture disappearing across the whole area",
+   "zh": "皮肤纹理整片消失",
+   "source": "vocab-local",
+   "src": "反向\\材质",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-531",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "leather reflection smeared into plastic",
+   "zh": "皮革反光糊成塑料",
+   "source": "vocab-local",
+   "src": "反向\\材质",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-533",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "hair stuck to the cheek",
+   "zh": "头发粘在面颊上",
+   "source": "vocab-local",
+   "src": "反向\\材质",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-534",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "shoulder and neck skin smeared into one plane",
+   "zh": "肩颈皮肤糊成一片",
+   "source": "vocab-local",
+   "src": "反向\\材质",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-535",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "a limb stretched into a thin sheet",
+   "zh": "肢体拉成薄片",
+   "source": "vocab-local",
+   "src": "反向\\穿模",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-538",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "an arm passing into the shoulder and back",
+   "zh": "手臂穿进肩背",
+   "source": "vocab-local",
+   "src": "反向\\穿模",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-539",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "a wrist passing into the other arm",
+   "zh": "手腕穿进对方手臂",
+   "source": "vocab-local",
+   "src": "反向\\穿模",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-540",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "fingers passing into the thigh",
+   "zh": "手指穿进大腿",
+   "source": "vocab-local",
+   "src": "反向\\穿模",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-541",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "two torsos fused into one plane",
+   "zh": "两人躯干融合成一片",
+   "source": "vocab-local",
+   "src": "反向\\多人",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-543",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "three bodies stacked and indistinguishable",
+   "zh": "三人叠压躯干分不清",
+   "source": "vocab-local",
+   "src": "反向\\多人",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-544",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "a body that does not connect to its legs",
+   "zh": "女方身体接不上腿",
+   "source": "vocab-local",
+   "src": "反向\\多人",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-545",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "a third arm entering out of nowhere",
+   "zh": "第三人手臂凭空接入",
+   "source": "vocab-local",
+   "src": "反向\\多人",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-548",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "circular blush patch with a hard edge",
+   "zh": "边界锐利的圆斑红晕",
+   "source": "vocab-local",
+   "src": "反向\\其他#58",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "local_neg_other-552",
+   "group": "local_neg_other",
+   "subgroup": "",
+   "en": "motion blur smearing the hand in a polaroid frame",
+   "zh": "拍立得剧烈运动模糊手糊",
+   "source": "vocab-local",
+   "src": "反向\\手部#401",
+   "kind": "dir",
+   "zh_missing": false
+  },
+  {
+   "id": "body_proportion.slim-waist",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "slim waist",
+   "zh": "纤细腰身",
+   "source": "builtin/body_proportion#0"
+  },
+  {
+   "id": "body_proportion.defined-waistline",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "defined waistline",
+   "zh": "清晰腰线",
+   "source": "builtin/body_proportion#1"
+  },
+  {
+   "id": "body_proportion.natural-waist",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "natural waist",
+   "zh": "自然腰线",
+   "source": "builtin/body_proportion#2"
+  },
+  {
+   "id": "body_proportion.high-waist",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "high waist",
+   "zh": "高腰",
+   "source": "builtin/body_proportion#3"
+  },
+  {
+   "id": "body_proportion.low-waist",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "low waist",
+   "zh": "低腰",
+   "source": "builtin/body_proportion#4"
+  },
+  {
+   "id": "body_proportion.waist-to-hip-ratio-0-7",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "waist-to-hip ratio 0.7",
+   "zh": "腰臀比 0.7",
+   "source": "builtin/body_proportion#5"
+  },
+  {
+   "id": "body_proportion.balanced-proportions",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "balanced proportions",
+   "zh": "比例匀称",
+   "source": "builtin/body_proportion#6"
+  },
+  {
+   "id": "body_proportion.long-legs",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "long legs",
+   "zh": "长腿",
+   "source": "builtin/body_proportion#7"
+  },
+  {
+   "id": "body_proportion.short-torso",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "short torso",
+   "zh": "短躯干",
+   "source": "builtin/body_proportion#8"
+  },
+  {
+   "id": "body_proportion.tall-and-slim",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "tall and slim",
+   "zh": "高挑纤细",
+   "source": "builtin/body_proportion#9"
+  },
+  {
+   "id": "body_proportion.petite-frame",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "petite frame",
+   "zh": "娇小骨架",
+   "source": "builtin/body_proportion#10"
+  },
+  {
+   "id": "body_proportion.straight-posture",
+   "group": "body_proportion",
+   "subgroup": "shared",
+   "en": "straight posture",
+   "zh": "挺拔体态",
+   "source": "builtin/body_proportion#11"
+  }
+ ]
+}

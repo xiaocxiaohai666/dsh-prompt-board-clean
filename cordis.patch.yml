@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-prompt-board-clean
+      name: dsh-prompt-board-clean
+      config:
+        enabled: true

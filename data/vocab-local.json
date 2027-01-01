@@ -1,0 +1,624 @@
+{
+  "_note": "纯本地通用词表；每条 term 的 src 指向本机真实文件/章节，可溯源。_kind: doc=文档直接抄录，dir=目录名+文件名归纳，pose=分类标签转换。",
+  "_sources": [
+    "文档/速查/PROMPT速查.md",
+    "文档/速查/PROMPT卡-1119.md",
+    "文档/笔记/分类框架-1119.md",
+    "文档/笔记/负面素材-崩点分类.md",
+    "反向素材库/"
+  ],
+  "_groups": [
+    {
+      "id": "local_neg_hand",
+      "name": "负向·手部（本地）",
+      "order": 20,
+      "multi": true,
+      "sensitive": false,
+      "terms": [
+        {
+          "en": "claw hand",
+          "zh": "爪形手",
+          "src": "负面素材-崩点分类.md#L65（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "toeless glove hands",
+          "zh": "无趾手套手",
+          "src": "负面素材-崩点分类.md#L65（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "hand merging into skin",
+          "zh": "手融进皮肤",
+          "src": "负面素材-崩点分类.md#L65（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "wrist bent backwards",
+          "zh": "腕部反折",
+          "src": "负面素材-崩点分类.md#L65（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "thumbs on both sides",
+          "zh": "拇指双侧化",
+          "src": "负面素材-崩点分类.md#L66（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "knuckle-less fingers",
+          "zh": "无指节手指",
+          "src": "负面素材-崩点分类.md#L66（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "finger count mismatch",
+          "zh": "双手指数不一致",
+          "src": "负面素材-崩点分类.md#L66（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "palm facing both ways",
+          "zh": "掌面同时朝两向",
+          "src": "负面素材-崩点分类.md#L66（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "extra fingers",
+          "zh": "多指",
+          "src": "负面素材-崩点分类.md#L67（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "fused fingers",
+          "zh": "指头融合",
+          "src": "负面素材-崩点分类.md#L67（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "six fingers",
+          "zh": "六指",
+          "src": "负面素材-崩点分类.md#L67（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "mutated hands",
+          "zh": "畸形手",
+          "src": "负面素材-崩点分类.md#L67（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "missing thumb",
+          "zh": "缺拇指",
+          "src": "负面素材-崩点分类.md#L67（1.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "five fingers, visible knuckles, natural nail highlights",
+          "zh": "手部重绘的正向句",
+          "src": "负面素材-崩点分类.md#L72（1.5 工程修法）",
+          "kind": "doc"
+        },
+        {
+          "en": "five fingers, three phalanges each",
+          "zh": "五指各三节",
+          "src": "分类框架-1119.md#L294（4. 四级：崩点（按发生频率排序））",
+          "kind": "doc"
+        },
+        {
+          "en": "extra hands, hands not connected to a body, identical faces",
+          "zh": "群像追加负面",
+          "src": "PROMPT卡-1119.md#L147（5. 通用负面词块（整段复制））",
+          "kind": "doc"
+        },
+        {
+          "en": "fused hands with object",
+          "zh": "手与道具融合",
+          "src": "PROMPT速查.md#L198（10.8 新增负面词（短剧类））",
+          "kind": "doc"
+        },
+        {
+          "en": "palm smeared into a flesh strip when the arm is raised",
+          "zh": "举臂手掌糊成肉条",
+          "src": "反向\\手部#007",
+          "kind": "dir"
+        },
+        {
+          "en": "fingers merged into a single mass over the mouth",
+          "zh": "捂嘴手指并成一团",
+          "src": "反向\\手部#010",
+          "kind": "dir"
+        },
+        {
+          "en": "fingers dissolving into a dark band edge",
+          "zh": "手指融进黑条边缘",
+          "src": "反向\\手部#011",
+          "kind": "dir"
+        },
+        {
+          "en": "arms ending without hands from behind",
+          "zh": "背身双臂末端无掌",
+          "src": "反向\\手部#012",
+          "kind": "dir"
+        },
+        {
+          "en": "a raised hand smeared into a flesh ball",
+          "zh": "抬起的手糊成肉球",
+          "src": "反向\\手部#021",
+          "kind": "dir"
+        },
+        {
+          "en": "fingers sinking into a cheek",
+          "zh": "手指陷进对方脸颊",
+          "src": "反向\\手部#024",
+          "kind": "dir"
+        },
+        {
+          "en": "fingers missing joints, smeared into a strip",
+          "zh": "手指缺节糊成肉条",
+          "src": "反向\\手部#058",
+          "kind": "dir"
+        },
+        {
+          "en": "only four fingers left, splayed outward",
+          "zh": "手只余四指外翻",
+          "src": "反向\\手部#069",
+          "kind": "dir"
+        },
+        {
+          "en": "only three fingers left on the leg",
+          "zh": "按腿手指只剩三条",
+          "src": "反向\\手部#075",
+          "kind": "dir"
+        },
+        {
+          "en": "interlocked wrists smeared into a flesh knot",
+          "zh": "交握手腕糊成肉结",
+          "src": "反向\\手部#083",
+          "kind": "dir"
+        },
+        {
+          "en": "overlapping palms with smeared edges",
+          "zh": "交叠手掌边缘糊化",
+          "src": "反向\\手部#089",
+          "kind": "dir"
+        },
+        {
+          "en": "five fingers in the wrong order on the palm",
+          "zh": "手掌五指错序排列",
+          "src": "反向\\手部#096",
+          "kind": "dir"
+        },
+        {
+          "en": "two hands fused at the edge",
+          "zh": "两只手边缘融合",
+          "src": "反向\\手部#045",
+          "kind": "dir"
+        }
+      ]
+    },
+    {
+      "id": "local_neg_other",
+      "name": "负向·其他崩点（本地）",
+      "order": 22,
+      "multi": true,
+      "sensitive": false,
+      "terms": [
+        {
+          "en": "plastic skin",
+          "zh": "塑料皮肤",
+          "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "airbrushed",
+          "zh": "过度磨皮",
+          "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "lowres",
+          "zh": "低分辨率",
+          "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "blurry",
+          "zh": "模糊",
+          "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "watermark",
+          "zh": "水印",
+          "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "text",
+          "zh": "文字",
+          "src": "PROMPT速查.md#L21（2. 身材四层（缺一层就假））",
+          "kind": "doc"
+        },
+        {
+          "en": "jpeg artifacts",
+          "zh": "JPEG 压缩块",
+          "src": "PROMPT速查.md#L110（6. 负面词（直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "studio lighting, harsh flash, HDR, over-saturation, perfect focus",
+          "zh": "去影棚味的风格类负面",
+          "src": "PROMPT速查.md#L113（6. 负面词（直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "mirrored watermark, text artifacts, gibberish text",
+          "zh": "短剧类文字负面",
+          "src": "PROMPT速查.md#L197（10.8 新增负面词（短剧类））",
+          "kind": "doc"
+        },
+        {
+          "en": "extra person in background",
+          "zh": "背景多出的人",
+          "src": "PROMPT速查.md#L199（10.8 新增负面词（短剧类））",
+          "kind": "doc"
+        },
+        {
+          "en": "circular blush patch",
+          "zh": "圆斑红晕",
+          "src": "PROMPT速查.md#L200（10.8 新增负面词（短剧类））",
+          "kind": "doc"
+        },
+        {
+          "en": "plastic sheen",
+          "zh": "塑料高光",
+          "src": "PROMPT速查.md#L200（10.8 新增负面词（短剧类））",
+          "kind": "doc"
+        },
+        {
+          "en": "blown highlights",
+          "zh": "高光过曝",
+          "src": "PROMPT速查.md#L200（10.8 新增负面词（短剧类））",
+          "kind": "doc"
+        },
+        {
+          "en": "visible pores, sharpened texture, dewy, glossy plastic skin, airbrushed, HDR",
+          "zh": "四条共用的质感负面",
+          "src": "PROMPT速查.md#L431（14.7 现成全套 prompt ×4）",
+          "kind": "doc"
+        },
+        {
+          "en": "merged bodies",
+          "zh": "躯干融合",
+          "src": "PROMPT速查.md#L432（14.7 现成全套 prompt ×4）",
+          "kind": "doc"
+        },
+        {
+          "en": "burned-in watermark, TG channel label in the top left, white rounded tag with bold text",
+          "zh": "烧录水印负面串",
+          "src": "PROMPT速查.md#L368（14.6 水印/UI 负面串）",
+          "kind": "doc"
+        },
+        {
+          "en": "IPPA badge with a serial number in the top right, white outlined slogan text mid right",
+          "zh": "角标与描边字负面",
+          "src": "PROMPT速查.md#L369（14.6 水印/UI 负面串）",
+          "kind": "doc"
+        },
+        {
+          "en": "bottom subtitle bar, chinese subtitle text, letterboxed info strip with a product code",
+          "zh": "字幕条负面",
+          "src": "PROMPT速查.md#L371（14.6 水印/UI 负面串）",
+          "kind": "doc"
+        },
+        {
+          "en": "picture-in-picture inset window, small inset in the corner, player controls, pause icon",
+          "zh": "画中画与播放器控件负面",
+          "src": "PROMPT速查.md#L372（14.6 水印/UI 负面串）",
+          "kind": "doc"
+        },
+        {
+          "en": "progress bar, timecode, like and repost counters, side handle icons, split-screen divider",
+          "zh": "UI 元素负面",
+          "src": "PROMPT速查.md#L373（14.6 水印/UI 负面串）",
+          "kind": "doc"
+        },
+        {
+          "en": "clean frame, no burned-in text, no overlay UI, native 16:9 frame, no status bar",
+          "zh": "清洁版正向句",
+          "src": "PROMPT速查.md#L380（14.6 水印/UI 负面串）",
+          "kind": "doc"
+        },
+        {
+          "en": "waxy skin",
+          "zh": "蜡像皮肤",
+          "src": "负面素材-崩点分类.md#L331（7.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "silicone sheen",
+          "zh": "硅胶油光",
+          "src": "负面素材-崩点分类.md#L331（7.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "poreless uniform skin",
+          "zh": "零毛孔均质皮肤",
+          "src": "负面素材-崩点分类.md#L331（7.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "doll-like joints",
+          "zh": "娃娃关节",
+          "src": "负面素材-崩点分类.md#L331（7.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "specular blowout",
+          "zh": "高光爆点",
+          "src": "负面素材-崩点分类.md#L332（7.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "over-smoothed face",
+          "zh": "过度磨皮的脸",
+          "src": "负面素材-崩点分类.md#L332（7.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "soap-opera effect",
+          "zh": "肥皂剧磨皮感",
+          "src": "负面素材-崩点分类.md#L311（7.1 症状清单（7 条））",
+          "kind": "doc"
+        },
+        {
+          "en": "fabric texture bleeding onto skin",
+          "zh": "布料纹理渗到皮肤",
+          "src": "负面素材-崩点分类.md#L332（7.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "cloth clipping through skin",
+          "zh": "布料穿皮肤",
+          "src": "负面素材-崩点分类.md#L374（8.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "hair through shoulder",
+          "zh": "头发穿肩",
+          "src": "负面素材-崩点分类.md#L374（8.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "limb through fabric",
+          "zh": "肢体穿布",
+          "src": "负面素材-崩点分类.md#L374（8.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "sheet cutting through leg",
+          "zh": "床单穿腿",
+          "src": "负面素材-崩点分类.md#L375（8.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "object floating above surface",
+          "zh": "物体悬空",
+          "src": "负面素材-崩点分类.md#L375（8.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "sharpened cutout edge",
+          "zh": "锐化的抠图边",
+          "src": "负面素材-崩点分类.md#L376（8.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "two people sharing one arm",
+          "zh": "两人共用一条手臂",
+          "src": "负面素材-崩点分类.md#L246（5.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "ambiguous limb ownership",
+          "zh": "肢体归属不清",
+          "src": "负面素材-崩点分类.md#L246（5.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "merged torsos",
+          "zh": "躯干融合（多人）",
+          "src": "负面素材-崩点分类.md#L246（5.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "cloned face on two bodies",
+          "zh": "两张脸克隆",
+          "src": "负面素材-崩点分类.md#L247（5.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "arm entering from nowhere",
+          "zh": "凭空出现的手臂",
+          "src": "负面素材-崩点分类.md#L247（5.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "three legs on two people",
+          "zh": "两人三条腿",
+          "src": "负面素材-崩点分类.md#L247（5.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "interlocked bodies",
+          "zh": "身体交错粘连",
+          "src": "负面素材-崩点分类.md#L247（5.4 负面词（英文，逗号分隔，直接抄））",
+          "kind": "doc"
+        },
+        {
+          "en": "temporal flicker, limb jitter, identity swap, face morph, texture crawl",
+          "zh": "视频崩点负面（前半）",
+          "src": "负面素材-崩点分类.md#L510（11. 负面词总表（直接粘贴））",
+          "kind": "doc"
+        },
+        {
+          "en": "background warping, snap-zoom distortion, cloth ghost trail",
+          "zh": "视频崩点负面（后半）",
+          "src": "负面素材-崩点分类.md#L511（11. 负面词总表（直接粘贴））",
+          "kind": "doc"
+        },
+        {
+          "en": "mirror showing a different pose, mismatched reflections, three figures, extra reflection, phone floating, wrong handedness in reflection",
+          "zh": "镜面专属负面",
+          "src": "PROMPT卡-1119.md#L185（7.3 双人镜面（镜中全身 + 前景实人））",
+          "kind": "doc"
+        },
+        {
+          "en": "bright red blood, arterial spray, blood pooling like paint, glossy candy red, wounds, gore, blood on face",
+          "zh": "血专属负面",
+          "src": "PROMPT卡-1119.md#L196（7.4 血（经期/破处叙事，只在纹理里））",
+          "kind": "doc"
+        },
+        {
+          "en": "bruise, purple contusion",
+          "zh": "防止红痕被画成淤青",
+          "src": "PROMPT卡-1119.md#L201（7.4 血（经期/破处叙事，只在纹理里））",
+          "kind": "doc"
+        },
+        {
+          "en": "soft bloom halation, silhouette merging into backdrop",
+          "zh": "白棚边缘融进背景",
+          "src": "PROMPT卡-1119.md#L211（7.5 白棚 × 液体（高调无影 + 湿痕））",
+          "kind": "doc"
+        },
+        {
+          "en": "color spill on floor",
+          "zh": "颜色溢到地面",
+          "src": "PROMPT卡-1119.md#L41（卡 4 · 人设布景（房间即人设，竖屏半身到全身））",
+          "kind": "doc"
+        },
+        {
+          "en": "skin smeared into a wax surface",
+          "zh": "皮肤光泽糊成蜡面",
+          "src": "反向\\材质#070",
+          "kind": "dir"
+        },
+        {
+          "en": "skin waxed with over-bright reflections",
+          "zh": "皮肤蜡化反光过亮",
+          "src": "反向\\材质#074",
+          "kind": "dir"
+        },
+        {
+          "en": "skin glossy like plastic",
+          "zh": "皮肤油亮成塑料",
+          "src": "反向\\材质#082",
+          "kind": "dir"
+        },
+        {
+          "en": "skin highlight turning into a plastic film",
+          "zh": "皮肤高光成塑料膜",
+          "src": "反向\\材质#086",
+          "kind": "dir"
+        },
+        {
+          "en": "thigh skin with plastic-like reflection",
+          "zh": "大腿皮肤塑料反光",
+          "src": "反向\\材质#091",
+          "kind": "dir"
+        },
+        {
+          "en": "skin texture disappearing across the whole area",
+          "zh": "皮肤纹理整片消失",
+          "src": "反向\\材质#098",
+          "kind": "dir"
+        },
+        {
+          "en": "leather reflection smeared into plastic",
+          "zh": "皮革反光糊成塑料",
+          "src": "反向\\材质#052",
+          "kind": "dir"
+        },
+        {
+          "en": "hair stuck to the cheek",
+          "zh": "头发粘在面颊上",
+          "src": "反向\\材质#040",
+          "kind": "dir"
+        },
+        {
+          "en": "shoulder and neck skin smeared into one plane",
+          "zh": "肩颈皮肤糊成一片",
+          "src": "反向\\材质#018",
+          "kind": "dir"
+        },
+        {
+          "en": "a limb stretched into a thin sheet",
+          "zh": "肢体拉成薄片",
+          "src": "反向\\穿模#005",
+          "kind": "dir"
+        },
+        {
+          "en": "an arm passing into the shoulder and back",
+          "zh": "手臂穿进肩背",
+          "src": "反向\\穿模#067",
+          "kind": "dir"
+        },
+        {
+          "en": "a wrist passing into the other arm",
+          "zh": "手腕穿进对方手臂",
+          "src": "反向\\穿模#093",
+          "kind": "dir"
+        },
+        {
+          "en": "fingers passing into the thigh",
+          "zh": "手指穿进大腿",
+          "src": "反向\\穿模#099",
+          "kind": "dir"
+        },
+        {
+          "en": "two torsos fused into one plane",
+          "zh": "两人躯干融合成一片",
+          "src": "反向\\多人#003",
+          "kind": "dir"
+        },
+        {
+          "en": "three bodies stacked and indistinguishable",
+          "zh": "三人叠压躯干分不清",
+          "src": "反向\\多人#060",
+          "kind": "dir"
+        },
+        {
+          "en": "a body that does not connect to its legs",
+          "zh": "女方身体接不上腿",
+          "src": "反向\\多人#061",
+          "kind": "dir"
+        },
+        {
+          "en": "a third arm entering out of nowhere",
+          "zh": "第三人手臂凭空接入",
+          "src": "反向\\多人#068",
+          "kind": "dir"
+        },
+        {
+          "en": "circular blush patch with a hard edge",
+          "zh": "边界锐利的圆斑红晕",
+          "src": "反向\\其他#58",
+          "kind": "dir"
+        },
+        {
+          "en": "motion blur smearing the hand in a polaroid frame",
+          "zh": "拍立得剧烈运动模糊手糊",
+          "src": "反向\\手部#401",
+          "kind": "dir"
+        }
+      ]
+    }
+  ],
+  "_coverage": {
+    "fromDocs": 66,
+    "fromDirs": 32,
+    "fromPoseTags": 0,
+    "total": 98
+  }
+}
